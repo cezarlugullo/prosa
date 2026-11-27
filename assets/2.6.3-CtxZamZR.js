@@ -1,0 +1,17 @@
+const e=`---
+version: 2.6.3
+date: 2024-10-12
+title: "Diverses améliorations pour de meilleures performances"
+source: 7d5ecaccc0a4
+---
+
+## Improved
+
+- 🔧 Diverses améliorations pour de meilleures performances.
+
+## Fixed
+
+- 🐞 Rapport de bug mis à jour pour un meilleur suivi des problèmes.
+- 🛠️ Correction [#333](https://github.com/thewh1teagle/vibe/issues/333).
+- 🛠️ Correction [#331](https://github.com/thewh1teagle/vibe/issues/331) en appliquant la valeur par défaut au profil release.
+`;export{e as default};

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cezarlugullo.github.io/prosa/#organization",
+      "name": "Prosa",
+      "url": "https://cezarlugullo.github.io/prosa/",
+      "logo": "https://cezarlugullo.github.io/prosa/logo.png",
+      "sameAs": [
+        "https://github.com/cezarlugullo/prosa"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cezarlugullo.github.io/prosa/#website",
+      "url": "https://cezarlugullo.github.io/prosa/",
+      "name": "Prosa",
+      "publisher": {
+        "@id": "https://cezarlugullo.github.io/prosa/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cezarlugullo.github.io/prosa/#app",
+      "name": "Prosa",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "description": "Local-first meeting workspace and transcription platform with hybrid live notes, calendar prep, verifiable AI chat, voice dictation, and offline audio/video transcription.",
+      "url": "https://cezarlugullo.github.io/prosa/",
+      "image": "https://cezarlugullo.github.io/prosa/preview.png",
+      "publisher": {
+        "@id": "https://cezarlugullo.github.io/prosa/#organization"
+      }
+    }
+  ]
+}

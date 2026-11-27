@@ -1,0 +1,24 @@
+# Prosa
+
+Official website: https://cezarlugullo.github.io/prosa/
+Project repository: https://github.com/cezarlugullo/prosa
+
+Prosa is a local-first meeting workspace and transcription platform — combining hybrid live meeting notes, calendar prep, verifiable AI chat & slash recipes, global voice dictation, speaker voiceprints, phone handoff, and offline audio/video transcription.
+
+Key pages:
+- Home: https://cezarlugullo.github.io/prosa/
+- Features: https://cezarlugullo.github.io/prosa/features
+- Documentation: https://cezarlugullo.github.io/prosa/docs
+- Changelog: https://cezarlugullo.github.io/prosa/changelog
+- Privacy Policy: https://cezarlugullo.github.io/prosa/privacy_policy.pdf
+
+Key capabilities:
+- Hybrid live meeting notes (My Notes + AI-enhanced summaries with timestamp citations)
+- Google Calendar agenda & pre-meeting context briefs with pending commitments
+- Meeting chat with slash recipes (/) and verifiable audio/transcript quotes
+- Automatic call detection, floating live pill, and global voice dictation
+- Speaker diarization and local voiceprints
+- Prosa Phone P2P encrypted mobile handoff (PWA)
+- Offline audio, video, and URL transcription across ~100 languages (Whisper & Parakeet)
+- Multi-format export (PDF, DOCX, HTML, Markdown, SRT, VTT, TXT, JSON, ICS)
+- Works on Windows, macOS, and Linux

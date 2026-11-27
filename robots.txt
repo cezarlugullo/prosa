@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cezarlugullo.github.io/prosa/sitemap.xml

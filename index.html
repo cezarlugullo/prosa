@@ -3,228 +3,69 @@
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Baixar o Prosa para Windows</title>
+		<title>Prosa — Notas de reunião, transcrição local e IA privada</title>
 		<meta
 			name="description"
-			content="Prosa: notas de reunião, agenda, chat com citações e transcrição de áudio e vídeo feita no seu próprio computador. Baixe o instalador para Windows." />
-		<meta name="theme-color" content="#5b6f00" />
+			content="Prosa une notas híbridas de reunião, agenda, chat com citações verificáveis, ditado por voz e transcrição 100% local de áudio e vídeo." />
+		<link rel="author" href="https://github.com/cezarlugullo" />
+		<meta name="keywords" content="prosa, notas de reunião, transcrição local, IA privada, agenda, ditado por voz, whisper, diarização" />
+		<meta name="theme-color" content="#f7f7f2" />
+
+		<!-- Light by default; dark only when the visitor picked it with the toggle. Runs before first paint to avoid a flash. -->
+		<script>
+			;(function () {
+				var isDark = false
+				try {
+					isDark = localStorage.getItem('prosa-theme') === 'dark'
+				} catch (e) {}
+				document.documentElement.classList.toggle('dark', isDark)
+				document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light')
+			})()
+		</script>
+		<meta name="robots" content="index, follow" />
+		<link rel="canonical" href="https://cezarlugullo.github.io/prosa/" />
+
+		<!-- Open Graph -->
 		<meta property="og:type" content="website" />
-		<meta property="og:title" content="Baixar o Prosa para Windows" />
-		<meta property="og:description" content="Notas de reunião e transcrição feitas no seu computador, sem mandar o áudio para a internet." />
-		<link rel="icon" type="image/svg+xml" href="favicon.svg" />
-		<style>
-			:root {
-				--fundo: #f7f7f2;
-				--cartao: #fcfcf8;
-				--texto: #292929;
-				--suave: #62625e;
-				--linha: #e2e3dc;
-				--oliva: #5b6f00;
-				--oliva-escuro: #4e5f00;
-				--sobre-oliva: #fcfcf8;
-				--aviso: #eef2d6;
-			}
-			@media (prefers-color-scheme: dark) {
-				:root {
-					--fundo: #1e1e1e;
-					--cartao: #262624;
-					--texto: #ecece6;
-					--suave: #a9a9a3;
-					--linha: #3a3a37;
-					--oliva: #b9cc52;
-					--oliva-escuro: #cfdf75;
-					--sobre-oliva: #1e1e1e;
-					--aviso: #2c3216;
-				}
-			}
-			* {
-				box-sizing: border-box;
-			}
-			body {
-				margin: 0;
-				background: var(--fundo);
-				color: var(--texto);
-				font: 1.0625rem/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-			}
-			main {
-				max-width: 44rem;
-				margin: 0 auto;
-				padding: 3.5rem 1.25rem 2rem;
-			}
-			.marca {
-				display: flex;
-				align-items: center;
-				gap: 0.875rem;
-			}
-			.marca img {
-				width: 3.5rem;
-				height: 3.5rem;
-			}
-			h1 {
-				margin: 0;
-				font: 400 2.5rem/1.1 Georgia, 'Times New Roman', serif;
-				letter-spacing: -0.01em;
-			}
-			.lema {
-				margin: 1.25rem 0 2rem;
-				font-size: 1.25rem;
-				color: var(--suave);
-			}
-			.baixar {
-				display: inline-flex;
-				align-items: center;
-				gap: 0.625rem;
-				padding: 0.95rem 1.5rem;
-				border-radius: 0.75rem;
-				background: var(--oliva);
-				color: var(--sobre-oliva);
-				font-weight: 600;
-				font-size: 1.125rem;
-				text-decoration: none;
-			}
-			.baixar:hover {
-				background: var(--oliva-escuro);
-			}
-			.baixar:focus-visible {
-				outline: 3px solid var(--oliva);
-				outline-offset: 3px;
-			}
-			.baixar svg {
-				width: 1.25rem;
-				height: 1.25rem;
-				flex: none;
-			}
-			.detalhe {
-				margin: 0.75rem 0 0;
-				font-size: 0.9375rem;
-				color: var(--suave);
-			}
-			section {
-				margin-top: 2.75rem;
-			}
-			h2 {
-				margin: 0 0 0.75rem;
-				font-size: 1.25rem;
-			}
-			ul,
-			ol {
-				margin: 0;
-				padding-left: 1.25rem;
-			}
-			li + li {
-				margin-top: 0.375rem;
-			}
-			.caixa {
-				padding: 1.25rem 1.5rem;
-				border: 1px solid var(--linha);
-				border-radius: 0.875rem;
-				background: var(--aviso);
-			}
-			.caixa p {
-				margin: 0 0 0.75rem;
-			}
-			.caixa p:last-child {
-				margin: 0.75rem 0 0;
-			}
-			kbd {
-				padding: 0.05rem 0.4rem;
-				border: 1px solid var(--linha);
-				border-radius: 0.375rem;
-				background: var(--cartao);
-				font: inherit;
-				font-weight: 600;
-				white-space: nowrap;
-			}
-			footer {
-				max-width: 44rem;
-				margin: 0 auto;
-				padding: 1.5rem 1.25rem 3rem;
-				border-top: 1px solid var(--linha);
-				font-size: 0.875rem;
-				color: var(--suave);
-			}
-			a {
-				color: var(--oliva);
-			}
-			@media (max-width: 30rem) {
-				h1 {
-					font-size: 2rem;
-				}
-				.baixar {
-					width: 100%;
-					justify-content: center;
-				}
-			}
-		</style>
+		<meta property="og:site_name" content="Prosa" />
+		<meta property="og:title" content="Prosa — A conversa inteira, guardada no seu computador." />
+		<meta
+			property="og:description"
+			content="Notas híbridas de reunião, agenda, chat com citações verificáveis e transcrição local com privacidade total." />
+		<meta property="og:url" content="https://cezarlugullo.github.io/prosa/" />
+		<meta property="og:locale" content="pt_BR" />
+		<meta property="og:image:type" content="image/png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image" content="https://cezarlugullo.github.io/prosa/og.png" />
+		<meta property="og:image:alt" content="Prosa — Plataforma de reuniões e transcrição local" />
+
+		<!-- Twitter -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Prosa — A conversa inteira, guardada no seu computador." />
+		<meta
+			name="twitter:description"
+			content="Notas híbridas de reunião, agenda, chat com citações verificáveis e transcrição local com privacidade total." />
+		<meta name="twitter:image:type" content="image/png" />
+		<meta name="twitter:image:width" content="1200" />
+		<meta name="twitter:image:height" content="630" />
+		<meta name="twitter:image" content="https://cezarlugullo.github.io/prosa/og.png" />
+		<meta name="twitter:image:alt" content="Prosa — Plataforma de reuniões e transcrição local" />
+
+		<!-- Favicons -->
+		<link rel="icon" href="/prosa/favicon.ico" />
+		<link rel="icon" type="image/svg+xml" href="/prosa/favicon.svg" />
+		<link rel="apple-touch-icon" href="/prosa/favicon-180x180.png" />
+
+		<!-- Preload -->
+		<link rel="preload" as="image" href="/prosa/preview.png" />
+
+		<!-- Structured Data -->
+		<script type="application/ld+json" src="/prosa/structured-data.jsonld"></script>
+		<script type="module" crossorigin src="/prosa/assets/index-7xgtatvo.js"></script>
+		<link rel="stylesheet" crossorigin href="/prosa/assets/index-CeWvWTpT.css">
 	</head>
 	<body>
-		<main>
-			<div class="marca">
-				<img src="favicon.svg" alt="" width="56" height="56" />
-				<h1>Prosa</h1>
-			</div>
-			<p class="lema">Notas de reunião e transcrição feitas no seu computador. O áudio não vai para a internet.</p>
-
-			<a class="baixar" id="baixar" href="https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-setup.exe">
-				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-					<path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" />
-				</svg>
-				Baixar o Prosa para Windows
-			</a>
-			<p class="detalhe" id="detalhe">Windows 10 ou 11, 64 bits. Instalador de cerca de 55 MB.</p>
-
-			<section>
-				<h2>O que o Prosa faz</h2>
-				<ul>
-					<li>Grava reuniões (microfone e som do computador) e transforma em notas organizadas.</li>
-					<li>Transcreve áudio e vídeo no próprio computador, sem enviar nada para servidores.</li>
-					<li>Agenda, ditado por voz e um chat que responde citando o trecho da reunião.</li>
-				</ul>
-			</section>
-
-			<section>
-				<h2>O Windows vai mostrar um aviso: é esperado</h2>
-				<div class="caixa">
-					<p>
-						O Prosa ainda não tem certificado de assinatura da Microsoft, que é pago. Por isso, ao abrir o instalador, o Windows mostra a tela azul
-						<strong>“O Windows protegeu o computador”</strong>. Para continuar:
-					</p>
-					<ol>
-						<li>Clique em <kbd>Mais informações</kbd>.</li>
-						<li>Clique em <kbd>Executar assim mesmo</kbd>.</li>
-					</ol>
-					<p>
-						Se o navegador disser que o arquivo “não é baixado com frequência”, escolha <kbd>Manter</kbd>. Baixe sempre por esta página, para ter o
-						instalador original.
-					</p>
-				</div>
-			</section>
-
-			<section>
-				<h2>Como instalar</h2>
-				<ol>
-					<li>Abra o arquivo <strong>Prosa-setup.exe</strong> que foi baixado.</li>
-					<li>Passe pelo aviso do Windows, como explicado acima.</li>
-					<li>Siga o instalador. No fim, o Prosa abre sozinho.</li>
-				</ol>
-			</section>
-		</main>
-		<footer>
-			O Prosa é baseado no <a href="https://github.com/thewh1teagle/vibe">Vibe</a>, software livre com licença MIT.
-			<a href="https://github.com/cezarlugullo/prosa/releases">Versões anteriores</a>.
-		</footer>
-		<script>
-			// Shows the current version and size; the button works without this.
-			fetch('https://api.github.com/repos/cezarlugullo/prosa/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
-				.then((res) => (res.ok ? res.json() : null))
-				.then((release) => {
-					const asset = release?.assets?.find((a) => a.name === 'Prosa-setup.exe')
-					if (!asset) return
-					const versao = String(release.tag_name || '').replace(/^v/, '')
-					const tamanho = Math.round(asset.size / 1024 / 1024)
-					document.getElementById('detalhe').textContent = `Versão ${versao} · Windows 10 ou 11, 64 bits · ${tamanho} MB`
-				})
-				.catch(() => {})
-		</script>
+		<div id="root"></div>
 	</body>
 </html>
