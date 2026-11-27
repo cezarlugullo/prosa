@@ -25,10 +25,10 @@
       "@id": "https://cezarlugullo.github.io/prosa/#app",
       "name": "Prosa",
       "applicationCategory": "ProductivityApplication",
-      "operatingSystem": "Windows, macOS, Linux",
-      "description": "Local-first meeting workspace and transcription platform with hybrid live notes, calendar prep, verifiable AI chat, voice dictation, and offline audio/video transcription.",
+      "operatingSystem": "Windows",
+      "description": "Record and transcribe your meetings on your own computer. Prosa writes the summary, lists decisions and tasks, and answers questions about what was said.",
       "url": "https://cezarlugullo.github.io/prosa/",
-      "image": "https://cezarlugullo.github.io/prosa/preview.png",
+      "image": "https://cezarlugullo.github.io/prosa/og.png",
       "publisher": {
         "@id": "https://cezarlugullo.github.io/prosa/#organization"
       }

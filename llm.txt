@@ -3,7 +3,7 @@
 Official website: https://cezarlugullo.github.io/prosa/
 Project repository: https://github.com/cezarlugullo/prosa
 
-Prosa is a local-first meeting workspace and transcription platform — combining hybrid live meeting notes, calendar prep, verifiable AI chat & slash recipes, global voice dictation, speaker voiceprints, phone handoff, and offline audio/video transcription.
+Prosa is a Windows app that records and transcribes your meetings on your own computer. It writes a summary, lists decisions and tasks, and answers questions about what was said.
 
 Key pages:
 - Home: https://cezarlugullo.github.io/prosa/
@@ -12,13 +12,13 @@ Key pages:
 - Changelog: https://cezarlugullo.github.io/prosa/changelog
 - Privacy Policy: https://cezarlugullo.github.io/prosa/privacy_policy.pdf
 
-Key capabilities:
-- Hybrid live meeting notes (My Notes + AI-enhanced summaries with timestamp citations)
-- Google Calendar agenda & pre-meeting context briefs with pending commitments
-- Meeting chat with slash recipes (/) and verifiable audio/transcript quotes
-- Automatic call detection, floating live pill, and global voice dictation
-- Speaker diarization and local voiceprints
-- Prosa Phone P2P encrypted mobile handoff (PWA)
-- Offline audio, video, and URL transcription across ~100 languages (Whisper & Parakeet)
-- Multi-format export (PDF, DOCX, HTML, Markdown, SRT, VTT, TXT, JSON, ICS)
-- Works on Windows, macOS, and Linux
+What it does:
+- Your own notes during a meeting, completed by AI, with the minute each passage was said
+- Your next meetings from Google Calendar, with what was left pending last time
+- Chat about past meetings, with ready-made shortcuts by typing /
+- Dictation into any program with a keyboard shortcut
+- Tells who spoke, recognizing voices on your own computer
+- Record on your phone and send it to your computer over an encrypted connection
+- Transcribes audio and video files, without internet, in nearly 100 languages
+- Export as PDF, Word (DOCX), HTML, Markdown, SRT or VTT captions, plain text, JSON or a calendar invite (ICS)
+- Windows 10 or 11 (64-bit); macOS and Linux are coming soon
