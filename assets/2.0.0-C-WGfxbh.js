@@ -1,1 +1,0 @@
-const r='---\r\nversion: 2.0.0\r\ndate: 2024-05-29\r\ntitle: "若 `CPU` 不受支援"\r\nsource: cf6896721f0a\r\n---\r\n\r\n## New\r\n\r\n- 在發行版本中加入 `Nvidia`\r\n- 為較舊的 CPU 新增發行版本\r\n\r\n## Improved\r\n\r\n- 在 `macOS` 上為 `GPU` 啟用 `metal` 框架,速度提升約 `~40%`\r\n- 更新至 `whisper.cpp` 版本 `1.6.2`\r\n\r\n## Fixed\r\n\r\n- 若 `CPU` 不受支援——顯示錯誤訊息,並在 `Windows` 上開啟修正用的 `URL`\r\n';export{r as default};
