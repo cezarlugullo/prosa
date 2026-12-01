@@ -53,7 +53,7 @@ Versões de teste aparecem em Releases marcadas como **Pre-release** e não cheg
 
 ## Privacidade
 
-Sem conta, a transcrição, as notas e os perfis de voz ficam no seu computador, e as versões publicadas não enviam métricas de uso. A conta é opcional: com ela, cada reunião nova (com o áudio) é enviada ao servidor do Prosa, e os pedidos à IA passam por ele. Serviços na nuvem, como provedores de IA, transcrição na nuvem ou o Google Agenda, só são usados se você os ativar. Os detalhes, inclusive como apagar os seus dados, estão na [Política de Privacidade](https://cezarlugullo.github.io/prosa/privacy_policy.md).
+Sem conta, a transcrição, as notas e os perfis de voz ficam no seu computador, e as versões publicadas não enviam métricas de uso. A conta é opcional: com ela, só vai ao servidor do Prosa o que você compartilhar, e os pedidos à IA passam por ele. Serviços na nuvem, como provedores de IA, transcrição na nuvem ou o Google Agenda, só são usados se você os ativar. Os detalhes, inclusive como apagar os seus dados, estão na [Política de Privacidade](https://cezarlugullo.github.io/prosa/privacy_policy.md).
 
 ## Ajuda
 

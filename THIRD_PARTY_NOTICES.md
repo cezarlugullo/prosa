@@ -49,28 +49,43 @@ O motor de transcrição `prosa-server.exe` também vem do Vibe (`vibe-server`),
 | Item | Detalhe |
 |---|---|
 | Arquivo | `ffmpeg.exe`, instalado ao lado de `Prosa.exe` |
-| Versão | 9.0.1 (build "essentials" de Gyan Doshi, gyan.dev, compilada com GCC 16.1.0) |
-| Licença | **GNU GPL versão 3** (o binário foi compilado com `--enable-gpl --enable-version3`; sem `--enable-nonfree`) |
+| Versão | n9.1-7-gb19b76de55 (FFmpeg 9.1 mais 7 commits depois da etiqueta `n9.1`, compilada em 30/11/2026 com GCC 16.2.0) |
+| Licença | **GNU LGPL** (versão 3 ou posterior, por causa de `--enable-version3`; compilado **sem** `--enable-gpl` e **sem** `--enable-nonfree`) |
 | Direitos autorais | Copyright (c) 2000-2026 the FFmpeg developers |
 | Uso no Prosa | Programa externo, executado como processo separado, para converter áudio e vídeo. O Prosa não é ligado (linkado) ao FFmpeg. |
-| Origem do binário | https://www.gyan.dev/ffmpeg/builds/ (arquivo `ffmpeg-release-essentials.zip`) |
-| Código-fonte | https://ffmpeg.org/releases/ffmpeg-9.0.1.tar.xz e os repositórios de Gyan Doshi em https://www.gyan.dev/ffmpeg/builds/ |
-| Texto da licença | https://www.gnu.org/licenses/gpl-3.0.html |
+| Origem do binário | Projeto FFmpeg-Builds (BtbN): https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n9.1-7-gb19b76de55-win64-lgpl-9.1.zip |
+| SHA-256 do arquivo baixado | `b6542fbb6d391bab3c52f77210e2403b3804b90241c3099f8497d8f4ca772536` |
+| SHA-256 do `ffmpeg.exe` | `4924d3c588793824472614caa2f081bdf59c76bcec7fd9f2943b5a70858f6722` |
+| Código-fonte | https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz (FFmpeg 9.1), o commit `b19b76de55` do repositório https://git.ffmpeg.org/ffmpeg.git, e os scripts de compilação em https://github.com/BtbN/FFmpeg-Builds |
+| Texto da licença | https://www.gnu.org/licenses/lgpl-3.0.html (também em `LICENSE.txt` dentro do arquivo `.zip` acima) |
 
-Esse build inclui bibliotecas de terceiros ligadas estaticamente, entre elas x264, x265, Xvid
-(GPL), libaom, libvpx, libopus, libvorbis, LAME, libass, libwebp, FreeType, HarfBuzz, zimg, GnuTLS,
-libsrt, OpenCore AMR e outras (lista completa na linha `configuration:` de `ffmpeg.exe -version`),
-cada uma com a própria licença (BSD, LGPL, GPL, MIT e similares).
+Esse build é LGPL: não inclui x264, x265 nem Xvid. Inclui, ligadas estaticamente, bibliotecas livres
+de terceiros como libopus, libvorbis, LAME (libmp3lame), libvpx, libaom, dav1d, libass e outras, cada
+uma com a própria licença (BSD, LGPL, MIT e similares); a lista completa está na linha `configuration:`
+de `ffmpeg.exe -version`.
 
-**Oferta de código-fonte (GPLv3, seção 6).** Quem receber o `ffmpeg.exe` junto com o Prosa pode pedir
-o código-fonte correspondente a esse binário. Ele é o do FFmpeg 9.0.1 acima, mais os scripts de
-compilação e as bibliotecas citadas, publicados pelo autor do build. Se não conseguir obtê-lo nos
-endereços acima, peça em https://github.com/cezarlugullo/prosa/issues: o código-fonte correspondente
-será fornecido sem custo além do envio. Esta oferta vale por pelo menos três anos a partir da última
-versão do Prosa que incluiu este `ffmpeg.exe`.
+**Aviso LGPL.** O FFmpeg é software livre; você pode redistribuí-lo e/ou modificá-lo nos termos da GNU
+Lesser General Public License, versão 3 ou, a seu critério, qualquer versão posterior. Ele é distribuído
+na esperança de ser útil, mas SEM QUALQUER GARANTIA, nem mesmo a garantia implícita de COMERCIALIZAÇÃO ou
+de ADEQUAÇÃO A UM FIM ESPECÍFICO. Como o `ffmpeg.exe` é um programa separado, você pode trocá-lo por outro
+build do FFmpeg colocando o arquivo no lugar dele.
 
-O restante do Prosa não é GPL: o FFmpeg é um programa independente, distribuído "por agregação", e a
-licença GPL dele não se estende ao Prosa.
+**Oferta de código-fonte (LGPL).** Quem receber o `ffmpeg.exe` junto com o Prosa pode pedir o código-fonte
+correspondente a esse binário. Ele é o do FFmpeg indicado acima, mais os scripts de compilação e as
+bibliotecas citadas, publicados pelo autor do build. Se não conseguir obtê-lo nos endereços acima, peça em
+https://github.com/cezarlugullo/prosa/issues: o código-fonte correspondente será fornecido sem custo além
+do envio. Esta oferta vale por pelo menos três anos a partir da última versão do Prosa que incluir este
+`ffmpeg.exe`.
+
+**Versões anteriores (GPLv3).** As versões do Prosa até a 3.5.21, inclusive, vieram com um FFmpeg
+compilado sob a **GNU GPL versão 3** (FFmpeg 9.0.1, build "essentials" de Gyan Doshi, gyan.dev, com x264,
+x265 e Xvid; código-fonte em https://ffmpeg.org/releases/ffmpeg-9.0.1.tar.xz e nos repositórios de Gyan
+Doshi em https://www.gyan.dev/ffmpeg/builds/). A oferta de código-fonte GPLv3 (seção 6) para essas versões
+continua válida por três anos a partir de 01/12/2026: quem as recebeu pode pedir o código-fonte
+correspondente em https://github.com/cezarlugullo/prosa/issues, sem custo além do envio.
+
+O FFmpeg é um programa independente, distribuído "por agregação"; a licença dele não se estende ao
+restante do Prosa.
 
 ---
 
