@@ -1,5 +1,7 @@
 # Prosa
 
+> **English:** local-first meeting notes for Windows. Prosa records and transcribes meetings on your own computer, completes your notes with a summary, decisions and tasks, and recognizes speakers by voice, without sending the audio to the internet.
+
 Notas de reunião e transcrição feitas no seu próprio computador.
 
 ![Prosa: suas reuniões e notas, no seu computador](https://cezarlugullo.github.io/prosa/og.png)
