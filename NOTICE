@@ -5,5 +5,7 @@ O Prosa é derivado do Vibe (https://github.com/thewh1teagle/vibe),
 Copyright (c) 2024 thewh1teagle, distribuído sob a licença MIT.
 O texto da licença está no arquivo LICENSE.
 
-O instalador inclui componentes de terceiros, como o FFmpeg
-(https://ffmpeg.org), cada um sob a sua própria licença.
+O instalador inclui componentes de terceiros, cada um sob a sua
+própria licença, entre eles o FFmpeg (https://ffmpeg.org), sob a
+GNU GPL versão 3. A lista completa, as atribuições exigidas e a oferta
+do código-fonte do FFmpeg estão em THIRD_PARTY_NOTICES.md.
