@@ -1,0 +1,16 @@
+const e=`---\r
+version: 3.2.1\r
+date: 2026-09-04\r
+title: "Les Mac Intel antérieurs à 2013 transcrivent à nouveau"\r
+source: 64bdeb29fbb3\r
+---\r
+\r
+## New\r
+\r
+- 🧮 **Jeu d'instructions du CPU** — Paramètres → Avancé → Processeur permet de choisir Automatique, AVX2 ou Base (AVX) pour la version CPU du moteur. Automatique suit ce que le processeur prend en charge ; Base est celle à choisir si la transcription plante avec une instruction illégale\r
+\r
+## Fixed\r
+\r
+- 💥 **Instruction illégale sur les anciens Mac Intel** — le moteur macOS Intel était compilé pour le CPU de la machine qui l'avait construit, si bien qu'un Mac Intel antérieur à Haswell (2013) plantait dès le chargement du modèle. macOS Intel propose désormais les deux mêmes versions CPU que Linux et Windows, et choisit la bonne au démarrage. Si le choix se révèle mauvais, Prosa relance le moteur sur la version de base tout seul et s'en souvient. Merci à @I-G-1-1 pour le signalement et la sortie de sysctl (#1499)\r
+- 🔍 **Ligne AVX2 dans les rapports de bug** — sur les Mac Intel elle était toujours à \`true\` ; c'est désormais une vraie vérification\r
+`;export{e as default};
