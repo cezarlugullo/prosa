@@ -6,17 +6,17 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://cezarlugullo.github.io/prosa/features</loc>
+    <loc>https://cezarlugullo.github.io/prosa/features/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cezarlugullo.github.io/prosa/docs</loc>
+    <loc>https://cezarlugullo.github.io/prosa/docs/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cezarlugullo.github.io/prosa/changelog</loc>
+    <loc>https://cezarlugullo.github.io/prosa/changelog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

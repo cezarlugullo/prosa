@@ -7,9 +7,9 @@ Prosa is a Windows app that records and transcribes your meetings on your own co
 
 Key pages:
 - Home: https://cezarlugullo.github.io/prosa/
-- Features: https://cezarlugullo.github.io/prosa/features
-- Documentation: https://cezarlugullo.github.io/prosa/docs
-- Changelog: https://cezarlugullo.github.io/prosa/changelog
+- Features: https://cezarlugullo.github.io/prosa/features/
+- Documentation: https://cezarlugullo.github.io/prosa/docs/
+- Changelog: https://cezarlugullo.github.io/prosa/changelog/
 - Privacy Policy: https://cezarlugullo.github.io/prosa/privacy_policy.md
 
 What it does:
