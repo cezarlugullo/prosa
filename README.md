@@ -1,7 +1,57 @@
 # Prosa
 
-Notas de reunião e transcrição feitas no seu computador.
+Notas de reunião e transcrição feitas no seu próprio computador.
 
-**Baixar para Windows:** https://cezarlugullo.github.io/prosa/
+![Prosa: suas reuniões e notas, no seu computador](og.png)
 
-Este repositório guarda apenas a página de download e os instaladores publicados em [Releases](https://github.com/cezarlugullo/prosa/releases). O Prosa é baseado no [Vibe](https://github.com/thewh1teagle/vibe) (licença MIT).
+**[Baixar o Prosa para Windows](https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-setup.exe)** · [Site](https://cezarlugullo.github.io/prosa/) · [Novidades](https://cezarlugullo.github.io/prosa/changelog) · [Documentação](https://cezarlugullo.github.io/prosa/docs)
+
+## O que o Prosa faz
+
+- Grava a reunião e transcreve no seu computador, sem mandar o áudio para a internet.
+- Completa as suas anotações com um resumo, as decisões e as tarefas, marcando o minuto de cada trecho.
+- Responde perguntas sobre reuniões anteriores.
+- Reconhece quem falou, pela voz, também no seu computador.
+- Transcreve arquivos de áudio e vídeo em quase 100 idiomas e exporta em PDF, Word, Markdown, legendas SRT/VTT e outros formatos.
+
+## Requisitos
+
+Windows 10 ou 11, 64 bits. As versões para macOS e Linux ainda não existem.
+
+## Instalar
+
+1. Baixe o [`Prosa-setup.exe`](https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-setup.exe) da versão mais recente.
+2. Abra o arquivo e siga o instalador.
+
+O instalador ainda não tem assinatura digital de editor. Por isso o Windows pode mostrar "O Windows protegeu o computador". Se quiser, confira o arquivo antes (veja abaixo) e depois clique em **Mais informações → Executar assim mesmo**.
+
+## Conferir o download
+
+Cada versão em [Releases](https://github.com/cezarlugullo/prosa/releases) traz um `SHA256SUMS.txt` com o hash de cada arquivo. No PowerShell, na pasta onde o arquivo foi salvo:
+
+```powershell
+Get-FileHash .\Prosa-setup.exe -Algorithm SHA256
+```
+
+O valor mostrado deve ser igual ao da linha `Prosa-setup.exe` do `SHA256SUMS.txt` daquela versão (maiúsculas e minúsculas não importam).
+
+## Atualizações
+
+O Prosa procura versões novas sozinho e só instala uma atualização se ela vier assinada com a chave do projeto.
+
+## Privacidade
+
+A transcrição, as notas e os perfis de voz ficam no seu computador. Se você compartilhar um projeto com alguém, as reuniões desse projeto passam por um servidor para chegar às pessoas convidadas. Serviços na nuvem (como provedores de IA ou o Google Agenda) só são usados se você os ativar. As métricas anônimas de estabilidade podem ser desligadas nas configurações. Detalhes na [Política de Privacidade](https://cezarlugullo.github.io/prosa/privacy_policy.md).
+
+## Ajuda
+
+- Problemas e sugestões: [abra uma issue](https://github.com/cezarlugullo/prosa/issues/new/choose).
+- Falhas de segurança: relate em particular, como explica o [SECURITY.md](SECURITY.md).
+
+## Sobre este repositório
+
+Aqui ficam só a página de download (servida em [cezarlugullo.github.io/prosa](https://cezarlugullo.github.io/prosa/)) e os instaladores publicados em Releases. O código do aplicativo não é público: os arquivos "Source code" que o GitHub anexa a cada versão trazem apenas a página de download.
+
+## Licença e créditos
+
+O Prosa é derivado do [Vibe](https://github.com/thewh1teagle/vibe), de thewh1teagle, e é distribuído sob a licença MIT ([LICENSE](LICENSE)). O [NOTICE](NOTICE) lista as atribuições.

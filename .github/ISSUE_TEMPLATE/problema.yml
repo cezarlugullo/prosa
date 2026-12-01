@@ -1,0 +1,48 @@
+name: Algo não funcionou
+description: Um erro, travamento ou resultado errado no Prosa.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Obrigado por avisar. Não cole aqui trechos de reuniões, senhas ou chaves de API.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Prosa
+      placeholder: "ex.: 3.5.21"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu
+      description: O que você fez e o que apareceu na tela. Se houver mensagem de erro, copie o texto.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir
+      placeholder: |
+        1. Abri...
+        2. Cliquei em...
+        3. Apareceu...
+  - type: textarea
+    id: anexos
+    attributes:
+      label: Prints ou arquivos
+      description: Arraste para cá, se ajudar a entender.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Relatar uma falha de segurança
+    url: https://github.com/cezarlugullo/prosa/security/advisories/new
+    about: Em particular, sem expor a falha em público.
+  - name: Documentação
+    url: https://cezarlugullo.github.io/prosa/docs
+    about: Como instalar, gravar, transcrever e exportar.

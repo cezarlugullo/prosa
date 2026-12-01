@@ -1,0 +1,9 @@
+Prosa
+Copyright (c) 2026 cezarlugullo
+
+O Prosa é derivado do Vibe (https://github.com/thewh1teagle/vibe),
+Copyright (c) 2024 thewh1teagle, distribuído sob a licença MIT.
+O texto da licença está no arquivo LICENSE.
+
+O instalador inclui componentes de terceiros, como o FFmpeg
+(https://ffmpeg.org), cada um sob a sua própria licença.
