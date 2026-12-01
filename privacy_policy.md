@@ -34,4 +34,4 @@ Métricas anônimas de estabilidade (sem nomes de arquivos, sem áudio e sem con
 
 ### 5. Código e Contato
 
-Para dúvidas ou suporte sobre esta Política de Privacidade, consulte o repositório oficial do projeto no [GitHub](https://github.com/cezarlugullo/prosa).
+Para dúvidas sobre esta Política de Privacidade ou para pedir ajuda, abra uma conversa em [github.com/cezarlugullo/prosa/issues](https://github.com/cezarlugullo/prosa/issues). Para relatar uma falha de segurança em particular, use [Relatar uma vulnerabilidade](https://github.com/cezarlugullo/prosa/security/advisories/new).

@@ -1,0 +1,28 @@
+{
+	"name": "Prosa",
+	"short_name": "Prosa",
+	"lang": "pt-BR",
+	"description": "Notas de reunião e transcrição feitas no seu computador.",
+	"start_url": "/prosa/",
+	"scope": "/prosa/",
+	"display": "browser",
+	"background_color": "#f7f7f2",
+	"theme_color": "#5b6f00",
+	"icons": [
+		{
+			"src": "favicon-192x192.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		},
+		{
+			"src": "favicon-512x512.png",
+			"sizes": "512x512",
+			"type": "image/png"
+		},
+		{
+			"src": "favicon.svg",
+			"sizes": "any",
+			"type": "image/svg+xml"
+		}
+	]
+}

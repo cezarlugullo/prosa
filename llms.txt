@@ -10,7 +10,7 @@ Key pages:
 - Features: https://cezarlugullo.github.io/prosa/features
 - Documentation: https://cezarlugullo.github.io/prosa/docs
 - Changelog: https://cezarlugullo.github.io/prosa/changelog
-- Privacy Policy: https://cezarlugullo.github.io/prosa/privacy_policy.pdf
+- Privacy Policy: https://cezarlugullo.github.io/prosa/privacy_policy.md
 
 What it does:
 - Your own notes during a meeting, completed by AI, with the minute each passage was said
