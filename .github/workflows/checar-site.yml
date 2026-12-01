@@ -1,0 +1,58 @@
+# Confere a página publicada em https://cezarlugullo.github.io/prosa/ depois de cada publicação (page_build),
+# toda segunda-feira e quando alguém pedir (workflow_dispatch): links quebrados e as notas do Lighthouse.
+name: Checar o site
+
+on:
+  page_build:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 9 * * 1' # segunda, 06:00 em Brasília
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checar-site
+  cancel-in-progress: true
+
+jobs:
+  links:
+    name: Links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Esperar o GitHub Pages servir a versão nova
+        run: sleep 45
+      - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          fail: true
+          args: >-
+            --no-progress
+            --max-retries 3
+            --retry-wait-time 5
+            --accept 200,206,429
+            --exclude 'github\.com/cezarlugullo/prosa/(security/advisories/new|issues/new)'
+            README.md SECURITY.md NOTICE
+            https://cezarlugullo.github.io/prosa/
+            https://cezarlugullo.github.io/prosa/sitemap.xml
+            https://cezarlugullo.github.io/prosa/llms.txt
+            https://cezarlugullo.github.io/prosa/privacy_policy.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  lighthouse:
+    name: Lighthouse
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Esperar o GitHub Pages servir a versão nova
+        run: sleep 45
+      - uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # 12.6.2
+        with:
+          urls: |
+            https://cezarlugullo.github.io/prosa/
+            https://cezarlugullo.github.io/prosa/features/
+            https://cezarlugullo.github.io/prosa/docs/
+            https://cezarlugullo.github.io/prosa/changelog/
+          configPath: .github/lighthouserc.json
+          uploadArtifacts: true

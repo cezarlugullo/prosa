@@ -2,9 +2,9 @@
 
 Notas de reunião e transcrição feitas no seu próprio computador.
 
-![Prosa: suas reuniões e notas, no seu computador](og.png)
+![Prosa: suas reuniões e notas, no seu computador](https://cezarlugullo.github.io/prosa/og.png)
 
-**[Baixar o Prosa para Windows](https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-setup.exe)** · [Site](https://cezarlugullo.github.io/prosa/) · [Novidades](https://cezarlugullo.github.io/prosa/changelog) · [Documentação](https://cezarlugullo.github.io/prosa/docs)
+**[Baixar o Prosa para Windows](https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-setup.exe)** · [Site](https://cezarlugullo.github.io/prosa/) · [Novidades](https://cezarlugullo.github.io/prosa/changelog/) · [Documentação](https://cezarlugullo.github.io/prosa/docs/)
 
 ## O que o Prosa faz
 
@@ -39,6 +39,16 @@ O valor mostrado deve ser igual ao da linha `Prosa-setup.exe` do `SHA256SUMS.txt
 
 O Prosa procura versões novas sozinho e só instala uma atualização se ela vier assinada com a chave do projeto.
 
+### Como as versões são numeradas
+
+As versões seguem o formato `MAIOR.MENOR.CORREÇÃO` (por exemplo, `3.6.2`):
+
+- **Correção** (o último número): só conserta problemas. As correções do mesmo dia saem juntas, em uma versão só.
+- **Menor** (o número do meio): traz alguma função nova e continua compatível com o que você já tem.
+- **Maior** (o primeiro número): muda algo de forma que exige atenção, e a nota da versão explica o quê.
+
+Versões de teste aparecem em Releases marcadas como **Pre-release** e não chegam a quem usa a versão estável. Cada versão tem uma nota dizendo o que muda para quem usa, e a lista completa fica em [Novidades](https://cezarlugullo.github.io/prosa/changelog/).
+
 ## Privacidade
 
 A transcrição, as notas e os perfis de voz ficam no seu computador. Se você compartilhar um projeto com alguém, as reuniões desse projeto passam por um servidor para chegar às pessoas convidadas. Serviços na nuvem (como provedores de IA ou o Google Agenda) só são usados se você os ativar. As métricas anônimas de estabilidade podem ser desligadas nas configurações. Detalhes na [Política de Privacidade](https://cezarlugullo.github.io/prosa/privacy_policy.md).
@@ -50,7 +60,7 @@ A transcrição, as notas e os perfis de voz ficam no seu computador. Se você c
 
 ## Sobre este repositório
 
-Aqui ficam só a página de download (servida em [cezarlugullo.github.io/prosa](https://cezarlugullo.github.io/prosa/)) e os instaladores publicados em Releases. O código do aplicativo não é público: os arquivos "Source code" que o GitHub anexa a cada versão trazem apenas a página de download.
+Aqui ficam os instaladores publicados em Releases e estes documentos. A página de download, servida em [cezarlugullo.github.io/prosa](https://cezarlugullo.github.io/prosa/), fica na branch [`gh-pages`](https://github.com/cezarlugullo/prosa/tree/gh-pages), e uma [verificação automática](.github/workflows/checar-site.yml) confere os links, a acessibilidade e o SEO dela a cada publicação. O código do aplicativo não é público: os arquivos "Source code" que o GitHub anexa a cada versão trazem apenas a página de download.
 
 ## Licença e créditos
 
