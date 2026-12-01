@@ -1,6 +1,6 @@
 ## Política de Privacidade do Prosa
 
-_Última atualização: 1º de dezembro de 2026. Vale para o Prosa 3.5.21 e posteriores, até a próxima revisão desta página._
+_Última atualização: 1º de dezembro de 2026. Vale para o Prosa 3.6.0 e posteriores. Onde a versão 3.5.21 ou anteriores se comportam de outro jeito, o texto avisa._
 
 Esta política explica, em linguagem simples, quais dados o Prosa trata, para onde eles vão e como você os apaga. Ela descreve o que o aplicativo faz de verdade hoje. Quando o comportamento mudar, esta página muda antes.
 
@@ -27,6 +27,7 @@ Mesmo sem conta, o Prosa se conecta à internet para:
 - **Baixar os modelos de transcrição** (Hugging Face e GitHub), quando você os escolhe.
 - **Procurar atualizações**: a cada 30 minutos ele pede o arquivo de versões ao GitHub (`github.com/cezarlugullo/prosa`) e mantém uma conexão com o serviço de avisos ntfy.sh para saber na hora que saiu versão nova. Nenhum dado seu vai nesses pedidos, só o endereço IP, que todo acesso à internet revela.
 - **Verificar se há internet**: contatos rápidos com 1.1.1.1, 8.8.8.8 e `www.gstatic.com`.
+- **Abrir o app do celular (Prosa Phone)**: quando você o liga, o QR leva o celular à página `cezarlugullo.github.io/prosa/phone`. (Até a 3.5.21, ele levava à página do projeto Vibe, do qual o Prosa deriva.)
 - **Baixar listas públicas de modelos de resumo** de um serviço externo, sem enviar nada seu.
 
 ---
@@ -52,11 +53,13 @@ Cada um desses serviços trata os dados segundo a própria política de privacid
 
 A conta é opcional: na tela de entrada dá para escolher "Continuar sem conta". Quando você entra numa conta, o Prosa passa a usar o **servidor do Prosa**, um computador do mantenedor, no Brasil, acessível pela internet pelo serviço Tailscale Funnel no endereço `prosa.tailddfceb.ts.net`.
 
-**Ao entrar na conta, o Prosa envia ao servidor, automaticamente:**
+**O que vai para o servidor (Prosa 3.6.0 e posteriores):** só o que você manda.
 
-- **Cada reunião nova que você salvar**: transcrição, notas, resumo, conversa com a IA, nomes de quem falou, evento da agenda ligado a ela e **o áudio** (comprimido). Isso acontece mesmo sem compartilhar a reunião com ninguém. Nas configurações da conta também há um botão para enviar a biblioteca inteira.
+- **Reuniões que você compartilha** (ou envia ao servidor pelo botão da reunião): transcrição, notas, resumo, conversa com a IA, nomes de quem falou, evento da agenda ligado a ela e **o áudio** (comprimido). Uma reunião que você não compartilha fica só no seu computador. Nas configurações da conta há um botão "Enviar todas as reuniões para o servidor", que só age quando você o usa.
 - **As edições** de reuniões que já estão no servidor.
-- **As suas conexões**: chaves de IA e de transcrição na nuvem, os tokens do Google Agenda, os endereços de agendas externas e as configurações das automações.
+- **As suas conexões de IA e de transcrição** (chaves e assinaturas) e as configurações das automações, para a IA da conta funcionar. **Os tokens do Google Agenda não vão para o servidor**: ficam só no seu computador.
+
+**Até a versão 3.5.21**, entrar na conta fazia o Prosa enviar ao servidor, sozinho, cada reunião nova com o áudio, mesmo sem compartilhar, e copiava para lá os tokens do Google Agenda. Ao atualizar para a 3.6.0, o envio automático é desligado. As reuniões que já tinham sido enviadas continuam no servidor até você apagá-las (seção 6). Os tokens do Google Agenda que estavam no servidor foram apagados dele.
 
 **A IA da conta:** com conta, os pedidos à IA (incluindo o texto da transcrição) passam pelo servidor, que os repassa ao serviço que você conectou à conta (por exemplo, a sua assinatura do ChatGPT ou do Claude). Para a IA não passar pelo servidor, escolha "Este PC" nas configurações de IA.
 
@@ -65,11 +68,11 @@ A conta é opcional: na tela de entrada dá para escolher "Continuar sem conta".
 **O que o servidor guarda:**
 
 - **Conta**: e-mail, nome de exibição, senha guardada só como resumo criptográfico (Argon2id), data de criação. Quem entra com o Google tem só e-mail e nome.
-- **Sessões**: aparelho, endereço IP, navegador ou sistema (até 120 caracteres) e datas de acesso, por 30 dias de validade.
-- **Registros de segurança**: tentativas de entrada (com o e-mail digitado), entradas, cadastros, com endereço IP. Erros dos serviços de IA ligados à sua conta.
+- **Sessões**: aparelho, endereço IP, navegador ou sistema (até 120 caracteres) e datas de acesso. Cada sessão vale 30 dias e é apagada 7 dias depois de vencer.
+- **Registros de segurança**: tentativas de entrada (com o e-mail digitado), entradas, cadastros, com endereço IP, guardados por 180 dias. Erros dos serviços de IA ligados à sua conta, guardados por 90 dias.
 - **Reuniões e áudio** enviados, e as suas notas particulares em reuniões compartilhadas.
 - **Projetos compartilhados e convites**: quem participa, papéis, e convites (validade padrão de 7 dias).
-- **Relatos de problema** que você envia pelo Prosa: descrição, versão, tela, opcionalmente as últimas linhas do registro e um print.
+- **Relatos de problema** que você envia pelo Prosa: descrição, versão, tela, opcionalmente as últimas linhas do registro e um print. Os já resolvidos são apagados 180 dias depois.
 
 **Segurança no servidor:** as suas conexões (chaves e tokens) ficam **criptografadas** (XChaCha20-Poly1305, com uma chave por conta). **As reuniões, o áudio e os demais dados ficam sem criptografia própria** no disco do servidor, protegidos pelo acesso ao computador, que fica restrito ao mantenedor. O mantenedor não tem tela para ler as reuniões das contas, mas tecnicamente tem acesso aos arquivos.
 
@@ -79,9 +82,12 @@ A conta é opcional: na tela de entrada dá para escolher "Continuar sem conta".
 
 ### 5. Telemetria e relatos de erro
 
-As versões publicadas do Prosa **não enviam métricas de uso**. A opção "Análises anônimas" aparece nas configurações, mas hoje não envia nada. Se isso mudar, esta política será atualizada antes, explicando o que é enviado.
+O Prosa **não envia métricas de uso**. Na versão 3.6.0, a opção "Análises anônimas", herdada do projeto Vibe, foi retirada junto com o código que as enviaria. Nas versões anteriores ela aparecia nas configurações, mas as versões publicadas não enviavam nada.
 
-Relatos de problema só são enviados quando você mesmo usa o botão de relatar, e só chegam ao servidor se você estiver com conta (até lá, ficam guardados no seu computador). Antes do envio, o Prosa tenta remover senhas e chaves do texto do registro.
+Há dois jeitos de relatar um problema, e os dois só agem quando você os usa:
+
+- **Pelo servidor** (com conta): o botão de relatar envia a sua descrição, a versão, a tela e, se você deixar, as últimas linhas do registro e um print. Sem conta, o relato fica guardado no seu computador até você entrar. Antes do envio, o Prosa tenta remover senhas e chaves do texto do registro.
+- **Pelo GitHub**: o botão abre no navegador o formulário público de problemas do Prosa (`github.com/cezarlugullo/prosa`), já preenchido com os registros deste computador. Nada é publicado até você revisar e enviar o formulário, e ele fica **público**: apague o que não quiser mostrar. (Até a 3.5.21, esse botão abria o formulário do projeto Vibe.)
 
 ---
 
@@ -95,9 +101,10 @@ Relatos de problema só são enviados quando você mesmo usa o botão de relatar
 
 **No servidor:**
 
-- Não há limite de tempo automático: reuniões, sessões vencidas e registros ficam até serem apagados.
-- **Apagar uma reunião no seu computador não apaga a cópia no servidor.**
-- Ainda não existe botão para apagar a conta. Peça a exclusão pelo contato da seção 1: ela remove a conta, as reuniões, o áudio, as conexões e o assistente. Ficam os registros de segurança e os relatos de problema (desligados da conta), e as notas que você deixou em reuniões de outras pessoas.
+- **Apagar uma reunião** (Prosa 3.6.0 e posteriores): se a reunião é sua e está no servidor, o Prosa pergunta se ela também deve sair de lá; quem recebeu o compartilhamento perde o acesso. Sem internet, dá para apagar só a cópia do seu computador e deixar a do servidor para depois. Até a 3.5.21, apagar no computador não apagava a cópia do servidor.
+- **Apagar a conta** (Prosa 3.6.0 e posteriores): em Configurações → Conta e servidor, "Apagar minha conta", confirmando com a senha (ou com o e-mail, para quem entra com o Google). Nas versões anteriores, peça pelo contato da seção 1.
+- **O que acontece ao apagar**: na hora, a conta deixa de funcionar, as sessões caem, as suas conexões (chaves e tokens) e o assistente são apagados, as suas notas em reuniões de outras pessoas somem e os seus registros de segurança perdem os detalhes que identificam você. A conta, as reuniões e o áudio vão para a lixeira do servidor, de onde o mantenedor pode restaurá-los por engano ou a seu pedido, e são **apagados de vez depois de 90 dias**. Reuniões apagadas uma a uma seguem o mesmo caminho.
+- Fica um registro de que a conta foi apagada, sem e-mail nem nome, pelos 180 dias dos registros de segurança.
 - O servidor faz cópias de segurança criptografadas, guardadas por até cerca de 6 meses. Um dado apagado pode continuar nelas até a cópia mais antiga expirar.
 
 ---
