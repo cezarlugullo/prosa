@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Política de Privacidade — Prosa</title>
+		<meta name="description" content="Política de Privacidade do Prosa — como o aplicativo trata gravações, transcrições, conta opcional e Google Agenda." />
+		<link rel="author" href="https://github.com/cezarlugullo" />
+		<meta name="keywords" content="prosa, notas de reunião, transcrição local, IA privada, agenda, ditado por voz, whisper, diarização" />
+		<meta name="theme-color" content="#f7f7f2" />
+
+		<!-- Light by default; dark only when the visitor picked it with the toggle. Runs before first paint to avoid a flash. -->
+		<script>
+			;(function () {
+				var isDark = false
+				try {
+					isDark = localStorage.getItem('prosa-theme') === 'dark'
+				} catch (e) {}
+				document.documentElement.classList.toggle('dark', isDark)
+				document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light')
+			})()
+		</script>
+		<meta name="robots" content="index, follow" />
+		<link rel="canonical" href="https://prosaio.app/privacy/" />
+
+		<!-- Open Graph -->
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Prosa" />
+		<meta property="og:title" content="Política de Privacidade — Prosa" />
+		<meta property="og:description" content="Política de Privacidade do Prosa — como o aplicativo trata gravações, transcrições, conta opcional e Google Agenda." />
+		<meta property="og:url" content="https://prosaio.app/privacy/" />
+		<meta property="og:locale" content="pt_BR" />
+		<meta property="og:image:type" content="image/png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image" content="https://prosaio.app/og.png" />
+		<meta property="og:image:alt" content="Prosa — Plataforma de reuniões e transcrição local" />
+
+		<!-- Twitter -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Política de Privacidade — Prosa" />
+		<meta name="twitter:description" content="Política de Privacidade do Prosa — como o aplicativo trata gravações, transcrições, conta opcional e Google Agenda." />
+		<meta name="twitter:image:type" content="image/png" />
+		<meta name="twitter:image:width" content="1200" />
+		<meta name="twitter:image:height" content="630" />
+		<meta name="twitter:image" content="https://prosaio.app/og.png" />
+		<meta name="twitter:image:alt" content="Prosa — Plataforma de reuniões e transcrição local" />
+
+		<!-- Favicons -->
+		<link rel="icon" href="/favicon.ico" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="apple-touch-icon" href="/favicon-180x180.png" />
+		<link rel="manifest" href="/manifest.webmanifest" />
+
+		<!-- Preload -->
+
+		<!-- Structured Data -->
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@graph": [
+					{
+						"@type": "Organization",
+						"@id": "https://prosaio.app/#organization",
+						"name": "Prosa",
+						"url": "https://prosaio.app/",
+						"logo": "https://prosaio.app/logo.png",
+						"sameAs": [
+							"https://github.com/cezarlugullo/prosa"
+						]
+					},
+					{
+						"@type": "WebSite",
+						"@id": "https://prosaio.app/#website",
+						"url": "https://prosaio.app/",
+						"name": "Prosa",
+						"inLanguage": "pt-BR",
+						"publisher": {
+							"@id": "https://prosaio.app/#organization"
+						}
+					},
+					{
+						"@type": "SoftwareApplication",
+						"@id": "https://prosaio.app/#app",
+						"name": "Prosa",
+						"applicationCategory": "BusinessApplication",
+						"applicationSubCategory": "Notas de reunião e transcrição",
+						"operatingSystem": "Windows 10, Windows 11 (64 bits)",
+						"inLanguage": "pt-BR",
+						"description": "Grave e transcreva suas reuniões no seu próprio computador. O Prosa resume a conversa, lista decisões e tarefas e responde perguntas sobre o que foi dito.",
+						"url": "https://prosaio.app/",
+						"downloadUrl": "https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-setup.exe",
+						"image": "https://prosaio.app/og.png",
+						"license": "https://github.com/cezarlugullo/prosa/blob/main/LICENSE",
+						"isBasedOn": "https://github.com/thewh1teagle/vibe",
+						"offers": {
+							"@type": "Offer",
+							"price": "0",
+							"priceCurrency": "BRL",
+							"description": "Gratuito para uso pessoal não comercial nesta versão. Uso comercial exige licença paga."
+						},
+						"publisher": {
+							"@id": "https://prosaio.app/#organization"
+						}
+					}
+				]
+			}
+		</script>
+		<script type="module" crossorigin src="/assets/index-Mz-PMI2R.js"></script>
+		<link rel="stylesheet" crossorigin href="/assets/index-J4szg1fJ.css">
+	</head>
+	<body>
+		<div id="root"><main style="max-width:68ch;margin:0 auto;padding:3rem 1.25rem;font-family:system-ui,sans-serif;line-height:1.7"><h1>Política de Privacidade</h1><h2>Política de Privacidade do Prosa</h2>
+<p><em>Última atualização: 21 de dezembro de 2026. Vale para o Prosa 3.6.0 e posteriores. Onde a versão 3.5.21 ou anteriores se comportam de outro jeito, o texto avisa.</em></p>
+<p>Esta política explica, em linguagem simples, quais dados o Prosa trata, para onde eles vão e como você os apaga. Ela descreve o que o aplicativo faz de verdade hoje. Quando o comportamento mudar, esta página muda antes.</p>
+<hr>
+<h3>1. Quem é o responsável</h3>
+<p>O Prosa é mantido por <strong>cezarlugullo (mantenedor do Prosa)</strong>, que é o responsável pelos dados tratados no servidor do Prosa (seção 4), nos termos da Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
+<p><strong>Contato:</strong> <a href="https://github.com/cezarlugullo/prosa/issues">github.com/cezarlugullo/prosa/issues</a>. Para pedidos sobre os seus dados (acesso, correção, exclusão), abra uma issue dizendo só o que você quer, <strong>sem colocar dados pessoais nela</strong>. A resposta combina com você um canal privado para confirmar a sua identidade. Falhas de segurança: <a href="https://github.com/cezarlugullo/prosa/security/advisories/new">Relatar uma vulnerabilidade</a>, que é privado.</p>
+<hr>
+<h3>2. Usando o Prosa sem conta</h3>
+<p>Sem entrar numa conta, tudo acontece no seu computador:</p>
+<ul>
+<li><strong>Gravações, transcrições, notas e resumos</strong> ficam na pasta <code>Documentos\Vibe</code> (ou na pasta que você escolher). A transcrição e a identificação de quem falou rodam no seu computador, com modelos baixados uma vez.</li>
+<li><strong>Configurações e registros (logs)</strong> ficam na pasta de dados do aplicativo no Windows.</li>
+<li><strong>Perfis de voz</strong> ficam só no seu computador.</li>
+</ul>
+<p>Mesmo sem conta, o Prosa se conecta à internet para:</p>
+<ul>
+<li><strong>Baixar os modelos de transcrição</strong> (Hugging Face e GitHub), quando você os escolhe.</li>
+<li><strong>Procurar atualizações</strong>: a cada 30 minutos ele pede o arquivo de versões ao GitHub (<code>github.com/cezarlugullo/prosa</code>) e mantém uma conexão com o serviço de avisos ntfy.sh para saber na hora que saiu versão nova. Nenhum dado seu vai nesses pedidos, só o endereço IP, que todo acesso à internet revela.</li>
+<li><strong>Verificar se há internet</strong>: contatos rápidos com 1.1.1.1, 8.8.8.8 e <code>www.gstatic.com</code>.</li>
+<li><strong>Abrir o app do celular (Prosa Phone)</strong>: quando você o liga, o QR leva o celular à página <code>prosaio.app/phone</code> (endereços anteriores em <code>cezarlugullo.github.io/prosa/phone</code> redirecionam automaticamente para lá; até a 3.5.21, ele levava à página do projeto Vibe, do qual o Prosa deriva).</li>
+<li><strong>Baixar listas públicas de modelos de resumo</strong> de um serviço externo, sem enviar nada seu.</li>
+</ul>
+<hr>
+<h3>3. Serviços que você liga</h3>
+<p>Nada disto funciona até você ativar nas configurações. Quando você ativa, o Prosa envia direto do seu computador para o serviço escolhido:</p>
+<ul>
+<li><strong>IA na nuvem</strong> (Claude, OpenAI, OpenRouter, Groq, Gemini e outros compatíveis): o texto da transcrição e das notas da reunião sobre a qual você pede o resumo ou faz perguntas. Com o <strong>Ollama</strong>, a IA roda no seu computador e nada sai dele. O resumo automático vem desligado.</li>
+<li><strong>Transcrição na nuvem</strong> (Gemini, Gladia, Groq, ElevenLabs, Deepgram, VibeVoice no Google Colab): <strong>o áudio da gravação</strong> vai para esse serviço, e a transcrição deixa de ser local.</li>
+<li><strong>Limpeza do ditado com IA</strong>: além do texto ditado, o nome do programa, o título da janela e o texto próximo ao cursor (nunca campos de senha).</li>
+<li><strong>Google Agenda</strong>: o Prosa pede permissão para ler as suas agendas e criar eventos (<code>calendar.readonly</code> e <code>calendar.events</code>). Ele lê os eventos de 2 horas atrás até 30 dias à frente: título, descrição, local, link da chamada e nome e e-mail dos convidados.</li>
+<li><strong>Automações</strong> (Slack, Notion, Linear, GitHub, webhooks como Zapier): o conteúdo da reunião que você mandar para elas.</li>
+<li><strong>Prosa Phone</strong>: o áudio gravado no celular vai para o seu computador por uma conexão criptografada ponta a ponta. Quando não há caminho direto entre os dois, ela passa por servidores de retransmissão públicos da n0 (o projeto iroh), que não conseguem ler o conteúdo. Vem desligado.</li>
+</ul>
+<p>Cada um desses serviços trata os dados segundo a própria política de privacidade.</p>
+<p><strong>Onde ficam as suas chaves:</strong> as chaves de API e os tokens desses serviços ficam no seu computador, nos arquivos de configuração do Prosa, <strong>sem criptografia própria</strong> (protegidos pelo seu usuário do Windows). A sessão da conta do Prosa fica no Gerenciador de Credenciais do Windows.</p>
+<hr>
+<h3>4. Usando o Prosa com conta</h3>
+<p>A conta é opcional: na tela de entrada dá para escolher &quot;Continuar sem conta&quot;. Quando você entra numa conta, o Prosa passa a usar o <strong>servidor do Prosa</strong>, um computador do mantenedor, no Brasil, acessível pela internet pelo serviço Tailscale Funnel no endereço <code>prosa.tailddfceb.ts.net</code>.</p>
+<p><strong>O que vai para o servidor (Prosa 3.6.0 e posteriores):</strong> só o que você manda.</p>
+<ul>
+<li><strong>Reuniões que você compartilha</strong> (ou envia ao servidor pelo botão da reunião): transcrição, notas, resumo, conversa com a IA, nomes de quem falou, evento da agenda ligado a ela e <strong>o áudio</strong> (comprimido). Uma reunião que você não compartilha fica só no seu computador. Nas configurações da conta há um botão &quot;Enviar todas as reuniões para o servidor&quot;, que só age quando você o usa.</li>
+<li><strong>As edições</strong> de reuniões que já estão no servidor.</li>
+<li><strong>As suas conexões de IA e de transcrição</strong> (chaves e assinaturas) e as configurações das automações, para a IA da conta funcionar. <strong>Os tokens do Google Agenda não vão para o servidor</strong>: ficam só no seu computador.</li>
+</ul>
+<p><strong>Até a versão 3.5.21</strong>, entrar na conta fazia o Prosa enviar ao servidor, sozinho, cada reunião nova com o áudio, mesmo sem compartilhar, e copiava para lá os tokens do Google Agenda. Ao atualizar para a 3.6.0, o envio automático é desligado. As reuniões que já tinham sido enviadas continuam no servidor até você apagá-las (seção 6). Os tokens do Google Agenda que estavam no servidor foram apagados dele.</p>
+<p><strong>A IA da conta:</strong> com conta, os pedidos à IA (incluindo o texto da transcrição) passam pelo servidor, que os repassa ao serviço que você conectou à conta (por exemplo, a sua assinatura do ChatGPT ou do Claude). Para a IA não passar pelo servidor, escolha &quot;Este PC&quot; nas configurações de IA.</p>
+<p><strong>O assistente da conta:</strong> cada conta tem um assistente que roda isolado no servidor. Quando uma reunião nova chega, ele a lê para sugerir a próxima reunião, usando a IA conectada à sua conta.</p>
+<p><strong>O que o servidor guarda:</strong></p>
+<ul>
+<li><strong>Conta</strong>: e-mail, nome de exibição, senha guardada só como resumo criptográfico (Argon2id), data de criação. Quem entra com o Google tem só e-mail e nome.</li>
+<li><strong>Sessões</strong>: aparelho, endereço IP, navegador ou sistema (até 120 caracteres) e datas de acesso. Cada sessão vale 30 dias e é apagada 7 dias depois de vencer.</li>
+<li><strong>Registros de segurança</strong>: tentativas de entrada (com o e-mail digitado), entradas, cadastros, com endereço IP, guardados por 180 dias. Erros dos serviços de IA ligados à sua conta, guardados por 90 dias.</li>
+<li><strong>Reuniões e áudio</strong> enviados, e as suas notas particulares em reuniões compartilhadas.</li>
+<li><strong>Projetos compartilhados e convites</strong>: quem participa, papéis, e convites (validade padrão de 7 dias).</li>
+<li><strong>Relatos de problema</strong> que você envia pelo Prosa: descrição, versão, tela, opcionalmente as últimas linhas do registro e um print. Os já resolvidos são apagados 180 dias depois.</li>
+</ul>
+<p><strong>Segurança no servidor:</strong> as suas conexões (chaves e tokens) ficam <strong>criptografadas</strong> (XChaCha20-Poly1305, com uma chave por conta). <strong>As reuniões, o áudio e os demais dados ficam sem criptografia própria</strong> no disco do servidor, protegidos pelo acesso ao computador, que fica restrito ao mantenedor. O mantenedor não tem tela para ler as reuniões das contas, mas tecnicamente tem acesso aos arquivos.</p>
+<p><strong>Compartilhar:</strong> quando você compartilha uma reunião ou um projeto, as pessoas convidadas passam a ver o que você compartilhou. Sair de um projeto tira o seu acesso; o que outras pessoas enviaram continua com elas.</p>
+<hr>
+<h3>5. Telemetria e relatos de erro</h3>
+<p>O Prosa <strong>não envia métricas de uso</strong>. Na versão 3.6.0, a opção &quot;Análises anônimas&quot;, herdada do projeto Vibe, foi retirada junto com o código que as enviaria. Nas versões anteriores ela aparecia nas configurações, mas as versões publicadas não enviavam nada.</p>
+<p>Há dois jeitos de relatar um problema, e os dois só agem quando você os usa:</p>
+<ul>
+<li><strong>Pelo servidor</strong> (com conta): o botão de relatar envia a sua descrição, a versão, a tela e, se você deixar, as últimas linhas do registro e um print. Sem conta, o relato fica guardado no seu computador até você entrar. Antes do envio, o Prosa tenta remover senhas e chaves do texto do registro.</li>
+<li><strong>Pelo GitHub</strong>: o botão abre no navegador o formulário público de problemas do Prosa (<code>github.com/cezarlugullo/prosa</code>), já preenchido com os registros deste computador. Nada é publicado até você revisar e enviar o formulário, e ele fica <strong>público</strong>: apague o que não quiser mostrar. (Até a 3.5.21, esse botão abria o formulário do projeto Vibe.)</li>
+</ul>
+<hr>
+<h3>6. Por quanto tempo os dados ficam e como apagar</h3>
+<p><strong>No seu computador:</strong></p>
+<ul>
+<li>Apagar uma reunião a move para a lixeira do Prosa (<code>Documentos\Vibe\.trash</code>), de onde ela pode voltar. Para apagar de vez, apague os arquivos dessa pasta.</li>
+<li>A opção de apagar transcrições antigas automaticamente (de 7 a 365 dias) remove só o texto da transcrição; notas, resumo e áudio continuam.</li>
+<li>Desinstalar o Prosa não apaga as suas reuniões.</li>
+</ul>
+<p><strong>No servidor:</strong></p>
+<ul>
+<li><strong>Apagar uma reunião</strong> (Prosa 3.6.0 e posteriores): se a reunião é sua e está no servidor, o Prosa pergunta se ela também deve sair de lá; quem recebeu o compartilhamento perde o acesso. Sem internet, dá para apagar só a cópia do seu computador e deixar a do servidor para depois. Até a 3.5.21, apagar no computador não apagava a cópia do servidor.</li>
+<li><strong>Apagar a conta</strong> (Prosa 3.6.0 e posteriores): em Configurações → Conta e servidor, &quot;Apagar minha conta&quot;, confirmando com a senha (ou com o e-mail, para quem entra com o Google). Nas versões anteriores, peça pelo contato da seção 1.</li>
+<li><strong>O que acontece ao apagar</strong>: na hora, a conta deixa de funcionar, as sessões caem, as suas conexões (chaves e tokens) e o assistente são apagados, as suas notas em reuniões de outras pessoas somem e os seus registros de segurança perdem os detalhes que identificam você. A conta, as reuniões e o áudio vão para a lixeira do servidor, de onde o mantenedor pode restaurá-los por engano ou a seu pedido, e são <strong>apagados de vez depois de 90 dias</strong>. Reuniões apagadas uma a uma seguem o mesmo caminho.</li>
+<li>Fica um registro de que a conta foi apagada, sem e-mail nem nome, pelos 180 dias dos registros de segurança.</li>
+<li>O servidor faz cópias de segurança criptografadas, guardadas por até cerca de 6 meses. Um dado apagado pode continuar nelas até a cópia mais antiga expirar.</li>
+</ul>
+<hr>
+<h3>7. Os seus direitos (LGPD)</h3>
+<p>Você pode pedir: confirmação de que tratamos dados seus, acesso a eles, correção, exclusão, uma cópia em formato aberto (portabilidade) e informação sobre com quem eles foram compartilhados. Também pode retirar o consentimento a qualquer momento, desligando o serviço nas configurações ou saindo da conta. Peça pelo contato da seção 1. Se não ficar satisfeito com a resposta, você pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<p>O Prosa não vende dados, não exibe anúncios e não usa as suas reuniões para treinar modelos de IA.</p>
+<hr>
+<h3>8. Mudanças nesta política</h3>
+<p>Mudanças ficam registradas no histórico do site e entram na data do topo. Mudanças que enviem mais dados seus para fora do seu computador serão avisadas nas notas da versão que as trouxer.</p>
+</main></div>
+	</body>
+</html>

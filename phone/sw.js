@@ -3,9 +3,9 @@
 // here is rewritten for the deploy base. Every path is therefore resolved
 // against `self.location`, i.e. the directory this worker is served from.
 //
-// The app is deployed under a subpath (`/prosa/phone/` on GitHub Pages), and a
-// worker's default scope is its own directory: a worker at `/prosa/phone/sw.js`
-// controls `/prosa/phone/` and below, and nothing of the website around it.
+// The app is deployed under a subpath (`/phone/` on prosaio.app), and a
+// worker's default scope is its own directory: a worker at `/phone/sw.js`
+// controls `/phone/` and below, and nothing of the website around it.
 //
 // It exists for one reason: make the app installable to the iOS/Android home
 // screen and survive a flaky network. It deliberately NEVER cache-firsts the
@@ -13,7 +13,7 @@
 
 const CACHE = 'vibe-phone-v2'
 
-/** Directory this worker was served from — `/` in dev, `/prosa/phone/` in production. */
+/** Directory this worker was served from — `/` in dev, `/phone/` in production. */
 const BASE = new URL('./', self.location).href
 
 const at = (path) => new URL(path, BASE).href

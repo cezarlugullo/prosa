@@ -1,16 +1,16 @@
 # Prosa
 
-Official website: https://cezarlugullo.github.io/prosa/
+Official website: https://prosaio.app/
 Project repository: https://github.com/cezarlugullo/prosa
 
 Prosa is a Windows app that records and transcribes your meetings on your own computer. It writes a summary, lists decisions and tasks, and answers questions about what was said.
 
 Key pages:
-- Home: https://cezarlugullo.github.io/prosa/
-- Features: https://cezarlugullo.github.io/prosa/features/
-- Documentation: https://cezarlugullo.github.io/prosa/docs/
-- Changelog: https://cezarlugullo.github.io/prosa/changelog/
-- Privacy Policy: https://cezarlugullo.github.io/prosa/privacy_policy.md
+- Home: https://prosaio.app/
+- Features: https://prosaio.app/features/
+- Documentation: https://prosaio.app/docs/
+- Changelog: https://prosaio.app/changelog/
+- Privacy Policy: https://prosaio.app/privacy/
 
 What it does:
 - Your own notes during a meeting, completed by AI, with the minute each passage was said

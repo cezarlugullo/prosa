@@ -1,6 +1,6 @@
 ## Política de Privacidade do Prosa
 
-_Última atualização: 1º de dezembro de 2026. Vale para o Prosa 3.6.0 e posteriores. Onde a versão 3.5.21 ou anteriores se comportam de outro jeito, o texto avisa._
+_Última atualização: 21 de dezembro de 2026. Vale para o Prosa 3.6.0 e posteriores. Onde a versão 3.5.21 ou anteriores se comportam de outro jeito, o texto avisa._
 
 Esta política explica, em linguagem simples, quais dados o Prosa trata, para onde eles vão e como você os apaga. Ela descreve o que o aplicativo faz de verdade hoje. Quando o comportamento mudar, esta página muda antes.
 
@@ -27,7 +27,7 @@ Mesmo sem conta, o Prosa se conecta à internet para:
 - **Baixar os modelos de transcrição** (Hugging Face e GitHub), quando você os escolhe.
 - **Procurar atualizações**: a cada 30 minutos ele pede o arquivo de versões ao GitHub (`github.com/cezarlugullo/prosa`) e mantém uma conexão com o serviço de avisos ntfy.sh para saber na hora que saiu versão nova. Nenhum dado seu vai nesses pedidos, só o endereço IP, que todo acesso à internet revela.
 - **Verificar se há internet**: contatos rápidos com 1.1.1.1, 8.8.8.8 e `www.gstatic.com`.
-- **Abrir o app do celular (Prosa Phone)**: quando você o liga, o QR leva o celular à página `cezarlugullo.github.io/prosa/phone`. (Até a 3.5.21, ele levava à página do projeto Vibe, do qual o Prosa deriva.)
+- **Abrir o app do celular (Prosa Phone)**: quando você o liga, o QR leva o celular à página `prosaio.app/phone` (endereços anteriores em `cezarlugullo.github.io/prosa/phone` redirecionam automaticamente para lá; até a 3.5.21, ele levava à página do projeto Vibe, do qual o Prosa deriva).
 - **Baixar listas públicas de modelos de resumo** de um serviço externo, sem enviar nada seu.
 
 ---
