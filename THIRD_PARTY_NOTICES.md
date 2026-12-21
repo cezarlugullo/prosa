@@ -1,20 +1,20 @@
 # Avisos de software de terceiros — Prosa
 
-O Prosa é um aplicativo gratuito para Windows que grava reuniões, transcreve a fala e organiza as
-anotações. Ele existe graças a software livre de outras pessoas e empresas. Este arquivo lista o que
-vem dentro do instalador (`Prosa-setup.exe`), o que o aplicativo baixa quando você o usa, e as licenças
-de cada parte. Você pode usar, copiar e redistribuir cada componente nos termos da licença dele, que
-vale apenas para aquele componente.
+O Prosa é um aplicativo proprietário para Windows (veja `LICENSE`) que grava reuniões, transcreve a
+fala e organiza as anotações. Ele utiliza componentes de software livre de terceiros. Este arquivo lista
+o que vem dentro do instalador (`Prosa-setup.exe`), o que o aplicativo baixa quando você o usa, e as
+licenças de cada parte. Você pode usar, copiar e redistribuir cada componente de terceiros nos termos da
+licença dele, que vale apenas para aquele componente e não altera a licença proprietária do Prosa.
 
-O Prosa é derivado do **Vibe**, projeto de código aberto de thewh1teagle.
+O Prosa é derivado originalmente do **Vibe**, projeto de código aberto de thewh1teagle.
 
-Última revisão: 01/12/2026, para a versão 3.5.21.
+Última revisão: 21/12/2026 (Prosa proprietário; mantendo atribuições do Vibe MIT e oferta de fonte do FFmpeg).
 
 ---
 
 ## 1. Projeto de origem: Vibe
 
-O Prosa parte do código do Vibe (https://github.com/thewh1teagle/vibe), distribuído sob a licença MIT:
+O Prosa parte originalmente do código do Vibe (https://github.com/thewh1teagle/vibe), distribuído sob a licença MIT abaixo. As adições, modificações e o aplicativo Prosa como produto são proprietários (veja `LICENSE`).
 
 ```
 MIT License
@@ -40,7 +40,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-O motor de transcrição `prosa-server.exe` também vem do Vibe (`vibe-server`), na mesma licença MIT.
+A base do motor de transcrição `prosa-server.exe` também deriva do Vibe (`vibe-server`), originalmente sob a licença MIT acima.
 
 ---
 
@@ -93,7 +93,7 @@ restante do Prosa.
 
 | Componente | Versão | Licença | Fonte / licença | Observação |
 |---|---|---|---|---|
-| Prosa / Vibe (`Prosa.exe`, `prosa-server.exe`) | 3.5.21 / servidor 0.6.3 | MIT | https://github.com/thewh1teagle/vibe | Copyright (c) 2024 thewh1teagle |
+| Vibe (código-base de origem em `Prosa.exe` e `prosa-server.exe`) | servidor 0.6.3 | MIT | https://github.com/thewh1teagle/vibe | Copyright (c) 2024 thewh1teagle (o Prosa em si é proprietário, veja `LICENSE`) |
 | whisper.cpp (motor Whisper em Rust sobre o ggml) | portado no `vibe-server` | MIT | https://github.com/ggml-org/whisper.cpp | Copyright (c) 2023-2024 The ggml authors |
 | ggml (bibliotecas pré-compiladas, Vulkan e CPU) | v0.22.0 | MIT | https://github.com/ggml-org/ggml | Copyright (c) 2023-2026 The ggml authors |
 | ONNX Runtime (via crate `ort` 2.0.0-rc.15, usado na impressão de voz CAM++) | binário baixado pelo `ort` na compilação | MIT | https://github.com/microsoft/onnxruntime | Copyright (c) Microsoft Corporation |

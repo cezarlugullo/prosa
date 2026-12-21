@@ -66,4 +66,4 @@ Aqui ficam os instaladores publicados em Releases e estes documentos. A página 
 
 ## Licença e créditos
 
-O Prosa é derivado do [Vibe](https://github.com/thewh1teagle/vibe), de thewh1teagle, e é distribuído sob a licença MIT ([LICENSE](LICENSE)). O [NOTICE](NOTICE) lista as atribuições, e o [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) traz as licenças de cada componente de terceiros, incluindo o FFmpeg (GPLv3) que vem no instalador e a oferta do código-fonte dele.
+O Prosa é software proprietário, com todos os direitos reservados ([LICENSE](LICENSE)). Esta versão é gratuita apenas para uso pessoal e não comercial. Uso comercial exige licença paga, sem autorização para redistribuição, modificação ou engenharia reversa. O Prosa deriva parcialmente do [Vibe](https://github.com/thewh1teagle/vibe) (licença MIT, de thewh1teagle). O [NOTICE](NOTICE) lista as atribuições, e o [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) traz as licenças de cada componente de terceiros, incluindo o FFmpeg (LGPLv3) que vem no instalador e a oferta do código-fonte dele.

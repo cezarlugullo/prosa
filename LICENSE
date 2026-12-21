@@ -1,22 +1,59 @@
-MIT License
+Licença de Uso do Prosa (Software Proprietário)
 
-Copyright (c) 2026 cezarlugullo (Prosa)
-Copyright (c) 2024 thewh1teagle (Vibe)
+Copyright (c) 2026 cezarlugullo. Todos os direitos reservados.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+O Prosa é software proprietário. O código-fonte não é público e nenhum direito
+sobre o aplicativo é cedido além do que está expressamente autorizado abaixo.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Uso pessoal (gratuito nesta versão)
+Você pode baixar, instalar e usar esta versão do Prosa gratuitamente apenas para
+uso pessoal e não comercial, sem vínculo com atividade profissional remunerada,
+prestação de serviços, clientes, empresas ou organizações.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Uso comercial (exige licença paga)
+Qualquer uso comercial, profissional, corporativo ou em nome de empresa,
+organização ou clientes exige licença comercial paga, obtida previamente junto
+ao titular dos direitos. Contato: https://github.com/cezarlugullo/prosa/issues
+(abra uma solicitação sem incluir dados pessoais sensíveis).
+
+3. Restrições
+Você não pode:
+- copiar, redistribuir, republicar, compartilhar instaladores ou disponibilizar
+  o Prosa a terceiros
+- vender, alugar, arrendar, emprestar ou sublicenciar o Prosa
+- modificar, adaptar, traduzir para redistribuição ou criar obras derivadas do
+  Prosa
+- fazer engenharia reversa, descompilar, desmontar ou tentar extrair o
+  código-fonte do Prosa, exceto na medida em que a legislação aplicável proíba
+  expressamente tal restrição
+
+4. Versões futuras e alteração de termos
+Esta licença vale apenas para a versão específica do Prosa obtida sob estes
+termos e não cria obrigação de fornecer suporte ou atualizações gratuitas.
+Versões futuras do Prosa podem alterar estes termos, inclusive passando a exigir
+licença paga ou assinatura também para uso pessoal.
+
+5. Componentes de terceiros e projeto de origem
+O Prosa deriva parcialmente do projeto Vibe (Copyright (c) 2024 thewh1teagle,
+licença MIT) e distribui componentes de terceiros sob suas próprias licenças,
+incluindo o FFmpeg sob a GNU LGPL versão 3 ou posterior. As restrições desta
+licença aplicam-se somente ao Prosa e não restringem os direitos concedidos
+pelas licenças originais desses componentes, listados em NOTICE e
+THIRD_PARTY_NOTICES.md.
+
+6. Isenção de garantia e responsabilidade
+O Prosa é fornecido "no estado em que se encontra" ("AS IS"), sem garantias
+expressas ou implícitas de qualquer natureza, incluindo comercialização,
+adequação a um fim específico ou não violação. Na extensão máxima permitida
+pela lei, o titular não responde por danos diretos, indiretos, incidentais ou
+perda de dados decorrentes do uso ou da impossibilidade de uso do aplicativo.
+
+---
+
+English summary: Prosa is proprietary software. Copyright (c) 2026 cezarlugullo.
+All rights reserved. Free for personal, non-commercial use only in this version.
+Commercial, professional, or organizational use requires a paid license.
+Redistribution, modification, and reverse engineering of Prosa are prohibited.
+Future versions may change these terms, including requiring payment for personal
+use. Third-party components (including Vibe under MIT and FFmpeg under LGPLv3+)
+remain under their own licenses as listed in NOTICE and THIRD_PARTY_NOTICES.md.
