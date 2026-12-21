@@ -1,4 +1,4 @@
-# Confere a página publicada em https://cezarlugullo.github.io/prosa/ depois de cada publicação (page_build),
+# Confere a página publicada em https://prosaio.app/ depois de cada publicação (page_build),
 # toda segunda-feira e quando alguém pedir (workflow_dispatch): links quebrados e as notas do Lighthouse.
 name: Checar o site
 
@@ -33,10 +33,11 @@ jobs:
             --accept 200,206,429
             --exclude 'github\.com/cezarlugullo/prosa/(security/advisories/new|issues/new)'
             README.md SECURITY.md NOTICE
-            https://cezarlugullo.github.io/prosa/
-            https://cezarlugullo.github.io/prosa/sitemap.xml
-            https://cezarlugullo.github.io/prosa/llms.txt
-            https://cezarlugullo.github.io/prosa/privacy_policy.md
+            https://prosaio.app/
+            https://prosaio.app/privacy/
+            https://prosaio.app/sitemap.xml
+            https://prosaio.app/llms.txt
+            https://prosaio.app/privacy_policy.md
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -50,9 +51,10 @@ jobs:
       - uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # 12.6.2
         with:
           urls: |
-            https://cezarlugullo.github.io/prosa/
-            https://cezarlugullo.github.io/prosa/features/
-            https://cezarlugullo.github.io/prosa/docs/
-            https://cezarlugullo.github.io/prosa/changelog/
+            https://prosaio.app/
+            https://prosaio.app/features/
+            https://prosaio.app/docs/
+            https://prosaio.app/changelog/
+            https://prosaio.app/privacy/
           configPath: .github/lighthouserc.json
           uploadArtifacts: true

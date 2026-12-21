@@ -4,9 +4,9 @@
 
 Notas de reunião e transcrição feitas no seu próprio computador.
 
-![Prosa: suas reuniões e notas, no seu computador](https://cezarlugullo.github.io/prosa/og.png)
+![Prosa: suas reuniões e notas, no seu computador](https://prosaio.app/og.png)
 
-**[Baixar o Prosa para Windows](https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-setup.exe)** · [Site](https://cezarlugullo.github.io/prosa/) · [Novidades](https://cezarlugullo.github.io/prosa/changelog/) · [Documentação](https://cezarlugullo.github.io/prosa/docs/)
+**[Baixar o Prosa para Windows](https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-setup.exe)** · [Site](https://prosaio.app/) · [Novidades](https://prosaio.app/changelog/) · [Documentação](https://prosaio.app/docs/)
 
 ## O que o Prosa faz
 
@@ -49,11 +49,11 @@ As versões seguem o formato `MAIOR.MENOR.CORREÇÃO` (por exemplo, `3.6.2`):
 - **Menor** (o número do meio): traz alguma função nova e continua compatível com o que você já tem.
 - **Maior** (o primeiro número): muda algo de forma que exige atenção, e a nota da versão explica o quê.
 
-Versões de teste aparecem em Releases marcadas como **Pre-release** e não chegam a quem usa a versão estável. Cada versão tem uma nota dizendo o que muda para quem usa, e a lista completa fica em [Novidades](https://cezarlugullo.github.io/prosa/changelog/).
+Versões de teste aparecem em Releases marcadas como **Pre-release** e não chegam a quem usa a versão estável. Cada versão tem uma nota dizendo o que muda para quem usa, e a lista completa fica em [Novidades](https://prosaio.app/changelog/).
 
 ## Privacidade
 
-Sem conta, a transcrição, as notas e os perfis de voz ficam no seu computador, e as versões publicadas não enviam métricas de uso. A conta é opcional: com ela, só vai ao servidor do Prosa o que você compartilhar, e os pedidos à IA passam por ele. Serviços na nuvem, como provedores de IA, transcrição na nuvem ou o Google Agenda, só são usados se você os ativar. Os detalhes, inclusive como apagar os seus dados, estão na [Política de Privacidade](https://cezarlugullo.github.io/prosa/privacy_policy.md).
+Sem conta, a transcrição, as notas e os perfis de voz ficam no seu computador, e as versões publicadas não enviam métricas de uso. A conta é opcional: com ela, só vai ao servidor do Prosa o que você compartilhar, e os pedidos à IA passam por ele. Serviços na nuvem, como provedores de IA, transcrição na nuvem ou o Google Agenda, só são usados se você os ativar. Os detalhes, inclusive como apagar os seus dados, estão na [Política de Privacidade](https://prosaio.app/privacy/).
 
 ## Ajuda
 
@@ -62,7 +62,7 @@ Sem conta, a transcrição, as notas e os perfis de voz ficam no seu computador,
 
 ## Sobre este repositório
 
-Aqui ficam os instaladores publicados em Releases e estes documentos. A página de download, servida em [cezarlugullo.github.io/prosa](https://cezarlugullo.github.io/prosa/), fica na branch [`gh-pages`](https://github.com/cezarlugullo/prosa/tree/gh-pages), e uma [verificação automática](.github/workflows/checar-site.yml) confere os links, a acessibilidade e o SEO dela a cada publicação. O código do aplicativo não é público: os arquivos "Source code" que o GitHub anexa a cada versão trazem apenas a página de download.
+Aqui ficam os instaladores publicados em Releases e estes documentos. A página de download, servida em [prosaio.app](https://prosaio.app/), fica na branch [`gh-pages`](https://github.com/cezarlugullo/prosa/tree/gh-pages), e uma [verificação automática](.github/workflows/checar-site.yml) confere os links, a acessibilidade e o SEO dela a cada publicação. O código do aplicativo não é público: os arquivos "Source code" que o GitHub anexa a cada versão trazem apenas a página de download.
 
 ## Licença e créditos
 

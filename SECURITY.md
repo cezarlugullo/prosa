@@ -17,5 +17,5 @@ O relato fica visível só para você e para quem mantém o projeto. Você receb
 
 - O aplicativo Prosa para Windows e o instalador `Prosa-setup.exe`.
 - O canal de atualização (`latest.json` e a verificação de assinatura das atualizações).
-- A página de download em cezarlugullo.github.io/prosa.
+- A página de download em prosaio.app.
 - Os links de convite para projetos compartilhados.
