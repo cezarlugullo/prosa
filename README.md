@@ -1,6 +1,6 @@
 # Prosa
 
-> **English:** local-first meeting notes for Windows. Prosa records and transcribes meetings on your own computer, completes your notes with a summary, decisions and tasks, and recognizes speakers by voice, without sending the audio to the internet.
+> **English:** local-first meeting notes for Windows and macOS. Prosa records and transcribes meetings on your own computer, completes your notes with a summary, decisions and tasks, and recognizes speakers by voice, without sending the audio to the internet.
 
 Notas de reunião e transcrição feitas no seu próprio computador.
 
@@ -18,16 +18,25 @@ Notas de reunião e transcrição feitas no seu próprio computador.
 
 ## Requisitos
 
-Windows 10 ou 11, 64 bits. As versões para macOS e Linux ainda não existem.
+Windows 10 ou 11 de 64 bits ou macOS 14.6 ou posterior em Macs com Apple Silicon ou Intel.
 
-## Instalar
+## Instalar no Windows
 
 1. Baixe o [`Prosa-setup.exe`](https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-setup.exe) da versão mais recente.
 2. Abra o arquivo e siga o instalador.
 
 O instalador ainda não tem assinatura digital de editor. Por isso o Windows pode mostrar "O Windows protegeu o computador". Se quiser, confira o arquivo antes (veja abaixo) e depois clique em **Mais informações → Executar assim mesmo**.
 
+## Instalar no Mac
+
+1. No menu Apple, abra **Sobre Este Mac**. Se aparecer um chip da Apple, baixe o [Prosa para Apple Silicon](https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-mac-apple-silicon.dmg). Se aparecer um processador Intel, baixe o [Prosa para Intel](https://github.com/cezarlugullo/prosa/releases/latest/download/Prosa-mac-intel.dmg).
+2. Confira o download, abra o DMG e arraste o Prosa para Aplicativos.
+3. Abra o Prosa em Aplicativos. O certificado é autoassinado e o macOS pode mostrar um aviso na primeira abertura. Consulte as [orientações da Apple](https://support.apple.com/pt-br/102445) antes de prosseguir.
+4. Ao gravar, autorize o microfone e o áudio do sistema. Você pode rever as permissões em Ajustes do Sistema → Privacidade e Segurança.
+
 ## Conferir o download
+
+No Terminal do Mac, execute `shasum -a 256 ~/Downloads/Prosa-mac-*.dmg` e compare a linha do arquivo baixado com a soma correspondente em `SHA256SUMS.txt`.
 
 Cada versão em [Releases](https://github.com/cezarlugullo/prosa/releases) traz um `SHA256SUMS.txt` com o hash de cada arquivo. No PowerShell, na pasta onde o arquivo foi salvo:
 
