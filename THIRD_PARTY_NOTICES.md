@@ -1,14 +1,14 @@
 # Avisos de software de terceiros — Prosa
 
-O Prosa é um aplicativo proprietário para Windows (veja `LICENSE`) que grava reuniões, transcreve a
+O Prosa é um aplicativo proprietário para Windows e macOS (veja `LICENSE`) que grava reuniões, transcreve a
 fala e organiza as anotações. Ele utiliza componentes de software livre de terceiros. Este arquivo lista
-o que vem dentro do instalador (`Prosa-setup.exe`), o que o aplicativo baixa quando você o usa, e as
+o que vem nos instaladores, o que o aplicativo baixa quando você o usa, e as
 licenças de cada parte. Você pode usar, copiar e redistribuir cada componente de terceiros nos termos da
 licença dele, que vale apenas para aquele componente e não altera a licença proprietária do Prosa.
 
 O Prosa é derivado originalmente do **Vibe**, projeto de código aberto de thewh1teagle.
 
-Última revisão: 21/12/2026 (Prosa proprietário; mantendo atribuições do Vibe MIT e oferta de fonte do FFmpeg).
+Última revisão em 22/12/2026, com a inclusão do FFmpeg para macOS.
 
 ---
 
@@ -45,6 +45,58 @@ A base do motor de transcrição `prosa-server.exe` também deriva do Vibe (`vib
 ---
 
 ## 2. FFmpeg (incluído no instalador)
+
+### macOS (Apple Silicon e Intel)
+
+O Prosa executa `Prosa.app/Contents/MacOS/ffmpeg` como um programa separado. É o
+[FFmpeg 9.1](https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz), © 2000–2026 the FFmpeg developers,
+sob a [GNU LGPL versão 3 ou posterior](https://www.gnu.org/licenses/lgpl-3.0.html), sem componentes
+GPL ou não redistribuíveis. Para a compressão de áudio, o FFmpeg incorpora estaticamente
+[LAME 4.0](https://distfiles.macports.org/lame/lame-4.0.tar.gz) ([projeto LAME](https://lame.sourceforge.io/),
+LGPL) e [Opus 1.5.2](https://downloads.xiph.org/releases/opus/opus-1.5.2.tar.gz) (BSD).
+
+O aviso e a oferta de código-fonte LGPL abaixo também se aplicam a esta versão do FFmpeg.
+A oferta inclui as fontes indicadas acima e o script de compilação `scripts/ffmpeg-mac.sh`.
+Substituir o executável dentro do aplicativo altera a assinatura do pacote no macOS.
+
+#### Opus
+
+```
+Copyright 2001-2023 Xiph.Org, Skype Limited, Octasic,
+                    Jean-Marc Valin, Timothy B. Terriberry,
+                    CSIRO, Gregory Maxwell, Mark Borgerding,
+                    Erik de Castro Lopo, Mozilla, Amazon
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+- Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+
+- Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+
+- Neither the name of Internet Society, IETF or IETF Trust, nor the
+names of specific contributors, may be used to endorse or promote
+products derived from this software without specific prior written
+permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER
+OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+### Windows
 
 | Item | Detalhe |
 |---|---|
@@ -93,7 +145,7 @@ restante do Prosa.
 
 | Componente | Versão | Licença | Fonte / licença | Observação |
 |---|---|---|---|---|
-| Vibe (código-base de origem em `Prosa.exe` e `prosa-server.exe`) | servidor 0.6.3 | MIT | https://github.com/thewh1teagle/vibe | Copyright (c) 2024 thewh1teagle (o Prosa em si é proprietário, veja `LICENSE`) |
+| Vibe (código-base de origem do Prosa e do motor) | servidor 0.6.10 | MIT | https://github.com/thewh1teagle/vibe | Copyright (c) 2024 thewh1teagle (o Prosa em si é proprietário, veja `LICENSE`) |
 | whisper.cpp (motor Whisper em Rust sobre o ggml) | portado no `vibe-server` | MIT | https://github.com/ggml-org/whisper.cpp | Copyright (c) 2023-2024 The ggml authors |
 | ggml (bibliotecas pré-compiladas, Vulkan e CPU) | v0.22.0 | MIT | https://github.com/ggml-org/ggml | Copyright (c) 2023-2026 The ggml authors |
 | ONNX Runtime (via crate `ort` 2.0.0-rc.15, usado na impressão de voz CAM++) | binário baixado pelo `ort` na compilação | MIT | https://github.com/microsoft/onnxruntime | Copyright (c) Microsoft Corporation |
