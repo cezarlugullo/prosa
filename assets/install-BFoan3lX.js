@@ -1,11 +1,12 @@
-const e=`<!-- source: 394465a3064b -->\r
+const e=`<!-- source: 344b8edd7166 -->\r
 \r
 # Veiledning for installasjon og oppsett\r
 \r
 ## Dette trenger du\r
 \r
 - **Windows:** Windows 10 eller 11, 64-bit. Last ned \`Prosa-setup.exe\` fra [utgivelsessiden](https://github.com/cezarlugullo/prosa/releases/latest).\r
-- **macOS og Linux:** kommer snart. Foreløpig kjører Prosa bare på Windows.\r
+- **macOS:** macOS 14.6 eller nyere. Last ned \`.dmg\`-filen for brikken din (Apple Silicon eller Intel) fra [utgivelsessiden](https://github.com/cezarlugullo/prosa/releases/latest). Hvis macOS blokkerer appen første gang, åpner du **Systeminnstillinger → Personvern og sikkerhet** og klikker **Åpne likevel**.\r
+- **Linux:** kommer snart.\r
 - **Datamaskin:** Alle nyere PC-er fungerer. Med et NVIDIA- eller AMD-grafikkort går transkripsjonen mye raskere.\r
 \r
 Installasjonsprogrammet har ikke noe Microsoft-sertifikat ennå, så Windows viser **«Windows beskyttet PC-en»** når du åpner det. Klikk **Mer informasjon**, deretter **Kjør likevel**.\r

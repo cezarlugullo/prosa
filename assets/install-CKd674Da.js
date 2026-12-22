@@ -1,11 +1,12 @@
-const e=`<!-- source: 394465a3064b -->\r
+const e=`<!-- source: 344b8edd7166 -->\r
 \r
 # Installations- und Einrichtungsanleitung\r
 \r
 ## Was Sie brauchen\r
 \r
 - **Windows:** Windows 10 oder 11, 64-Bit. Laden Sie \`Prosa-setup.exe\` von der [Releases-Seite](https://github.com/cezarlugullo/prosa/releases/latest) herunter.\r
-- **macOS und Linux:** demnächst verfügbar. Vorerst läuft Prosa nur unter Windows.\r
+- **macOS:** macOS 14.6 oder neuer. Laden Sie die \`.dmg\` für Ihren Chip (Apple Silicon oder Intel) von der [Releases-Seite](https://github.com/cezarlugullo/prosa/releases/latest) herunter. Falls macOS die App beim ersten Öffnen blockiert, öffnen Sie **Systemeinstellungen → Datenschutz & Sicherheit** und klicken Sie auf **Dennoch öffnen**.\r
+- **Linux:** demnächst verfügbar.\r
 - **Computer:** Jeder halbwegs aktuelle PC genügt. Mit einer NVIDIA- oder AMD-Grafikkarte geht die Transkription deutlich schneller.\r
 \r
 Das Installationsprogramm hat noch kein Microsoft-Zertifikat, daher zeigt Windows beim Öffnen **„Der Computer wurde durch Windows geschützt“** an. Klicken Sie auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.\r

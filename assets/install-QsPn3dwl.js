@@ -1,11 +1,12 @@
-const r=`<!-- source: 394465a3064b -->\r
+const r=`<!-- source: 344b8edd7166 -->\r
 \r
 # 설치 및 설정 가이드\r
 \r
 ## 필요한 것\r
 \r
 - **Windows:** Windows 10 또는 11, 64비트. [릴리스 페이지](https://github.com/cezarlugullo/prosa/releases/latest)에서 \`Prosa-setup.exe\`를 받으세요.\r
-- **macOS 및 Linux:** 곧 지원 예정입니다. 현재 Prosa는 Windows에서만 실행됩니다.\r
+- **macOS:** macOS 14.6 이상. 사용 중인 칩(Apple Silicon 또는 Intel)에 맞는 \`.dmg\`를 [릴리스 페이지](https://github.com/cezarlugullo/prosa/releases/latest)에서 받으세요. 처음 열 때 macOS가 차단하면 **시스템 설정 → 개인정보 보호 및 보안**에서 **그래도 열기**를 클릭하세요.\r
+- **Linux:** 곧 지원 예정입니다.\r
 - **컴퓨터:** 최근 PC라면 어느 것이든 됩니다. NVIDIA나 AMD 그래픽 카드가 있으면 전사가 훨씬 빨라집니다.\r
 \r
 설치 파일에는 아직 Microsoft 인증서가 없어서, 실행하면 Windows에 **“Windows의 PC 보호”** 창이 표시됩니다. **추가 정보**를 클릭한 다음 **실행**을 클릭하세요.\r

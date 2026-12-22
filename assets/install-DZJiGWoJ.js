@@ -1,11 +1,12 @@
-const a=`<!-- source: 394465a3064b -->\r
+const a=`<!-- source: 344b8edd7166 -->\r
 \r
 # Guia de Instalação e Configuração\r
 \r
 ## O que você precisa\r
 \r
 - **Windows:** Windows 10 ou 11, 64 bits. Baixe o \`Prosa-setup.exe\` da [página de versões](https://github.com/cezarlugullo/prosa/releases/latest).\r
-- **macOS e Linux:** em breve. Por enquanto o Prosa é só para Windows.\r
+- **macOS:** macOS 14.6 ou mais recente. Baixe o \`.dmg\` do seu chip (Apple Silicon ou Intel) na [página de versões](https://github.com/cezarlugullo/prosa/releases/latest). Na primeira vez, abra **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim** se o macOS bloquear.\r
+- **Linux:** em breve.\r
 - **Computador:** qualquer PC recente serve. Com placa de vídeo NVIDIA ou AMD, a transcrição fica bem mais rápida.\r
 \r
 O instalador ainda não tem certificado da Microsoft, então o Windows mostra **“O Windows protegeu o computador”** ao abrir. Clique em **Mais informações** e depois em **Executar assim mesmo**.\r

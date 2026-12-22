@@ -1,11 +1,12 @@
-const r=`<!-- source: 394465a3064b -->\r
+const r=`<!-- source: 344b8edd7166 -->\r
 \r
 # מדריך התקנה והגדרה\r
 \r
 ## מה צריך\r
 \r
 - **Windows:** ‏Windows 10 או 11, ‏64 סיביות. הורידו את \`Prosa-setup.exe\` מ[דף הגרסאות](https://github.com/cezarlugullo/prosa/releases/latest).\r
-- **macOS ו-Linux:** בקרוב. בינתיים Prosa פועלת ב-Windows בלבד.\r
+- **macOS:** macOS 14.6 ואילך. הורידו את קובץ ה-\`.dmg\` לשבב שלכם (Apple Silicon או Intel) מ[דף הגרסאות](https://github.com/cezarlugullo/prosa/releases/latest). אם macOS חוסמת את הפתיחה הראשונה, פתחו את **System Settings → Privacy & Security** ולחצו על **Open Anyway**.\r
+- **Linux:** בקרוב.\r
 - **מחשב:** כל מחשב עדכני מתאים. עם כרטיס מסך של NVIDIA או AMD התמלול מהיר בהרבה.\r
 \r
 למתקין עדיין אין אישור (תעודה) של Microsoft, ולכן Windows מציגה **“Windows הגן על המחשב שלך”** כשפותחים אותו. לחצו על **מידע נוסף**, ואז על **הפעל בכל זאת**.\r

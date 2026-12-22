@@ -1,11 +1,12 @@
-const r=`<!-- source: 394465a3064b -->\r
+const r=`<!-- source: 344b8edd7166 -->\r
 \r
 # インストールとセットアップガイド\r
 \r
 ## 必要なもの\r
 \r
 - **Windows:** Windows 10 または 11（64 ビット）。[リリースページ](https://github.com/cezarlugullo/prosa/releases/latest)から \`Prosa-setup.exe\` を入手してください。\r
-- **macOS と Linux:** 近日公開予定です。現時点では Prosa は Windows のみで動作します。\r
+- **macOS:** macOS 14.6 以降。お使いのチップ（Apple Silicon または Intel）用の \`.dmg\` を[リリースページ](https://github.com/cezarlugullo/prosa/releases/latest)から入手してください。初回起動時に macOS がブロックした場合は、**システム設定 → プライバシーとセキュリティ**を開き、**このまま開く**をクリックしてください。\r
+- **Linux:** 近日公開予定です。\r
 - **パソコン:** 最近のパソコンならどれでも動きます。NVIDIA や AMD のグラフィックスカードがあれば、文字起こしがぐっと速くなります。\r
 \r
 インストーラーにはまだ Microsoft の証明書が付いていないため、開くと Windows に **“Windows によって PC が保護されました”** と表示されます。**詳細情報**をクリックし、続けて**実行**をクリックしてください。\r

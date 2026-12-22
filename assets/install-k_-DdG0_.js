@@ -1,11 +1,12 @@
-const r=`<!-- source: 394465a3064b -->\r
+const r=`<!-- source: 344b8edd7166 -->\r
 \r
 # Ръководство за инсталация и настройка\r
 \r
 ## Какво ви трябва\r
 \r
 - **Windows:** Windows 10 или 11, 64-битова версия. Изтеглете \`Prosa-setup.exe\` от [страницата с версии](https://github.com/cezarlugullo/prosa/releases/latest).\r
-- **macOS и Linux:** очаквайте скоро. Засега Prosa работи само на Windows.\r
+- **macOS:** macOS 14.6 или по-нова версия. Изтеглете \`.dmg\` файла за вашия чип (Apple Silicon или Intel) от [страницата с версии](https://github.com/cezarlugullo/prosa/releases/latest). При първото отваряне, ако macOS блокира Prosa, отворете **System Settings → Privacy & Security** и щракнете върху **Open Anyway**.\r
+- **Linux:** очаквайте скоро.\r
 - **Компютър:** върши работа всеки по-нов компютър. С графична карта NVIDIA или AMD транскрипцията е много по-бърза.\r
 \r
 Инсталаторът все още няма сертификат на Microsoft, затова при отварянето му Windows показва **„Windows защити компютъра ви“**. Щракнете върху **Повече информация**, след това върху **Изпълнение въпреки това**.\r

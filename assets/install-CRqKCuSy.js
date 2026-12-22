@@ -1,11 +1,12 @@
-const e=`<!-- source: 394465a3064b -->\r
+const e=`<!-- source: 344b8edd7166 -->\r
 \r
 # Průvodce instalací a nastavením\r
 \r
 ## Co potřebujete\r
 \r
 - **Windows:** Windows 10 nebo 11, 64bitový. Stáhněte si \`Prosa-setup.exe\` ze [stránky s vydáními](https://github.com/cezarlugullo/prosa/releases/latest).\r
-- **macOS a Linux:** již brzy. Zatím Prosa běží pouze ve Windows.\r
+- **macOS:** macOS 14.6 nebo novější. Stáhněte si \`.dmg\` pro svůj čip (Apple Silicon nebo Intel) ze [stránky s vydáními](https://github.com/cezarlugullo/prosa/releases/latest). Pokud macOS aplikaci při prvním otevření zablokuje, otevřete **Nastavení systému → Soukromí a zabezpečení** a klikněte na **Přesto otevřít**.\r
+- **Linux:** již brzy.\r
 - **Počítač:** postačí jakýkoli novější počítač. S grafickou kartou NVIDIA nebo AMD je přepis mnohem rychlejší.\r
 \r
 Instalační program zatím nemá certifikát Microsoftu, proto Windows při jeho spuštění zobrazí **„Windows ochránil váš počítač“**. Klikněte na **Další informace** a poté na **Přesto spustit**.\r

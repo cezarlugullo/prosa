@@ -1,11 +1,12 @@
-const r=`<!-- source: 394465a3064b -->\r
+const r=`<!-- source: 344b8edd7166 -->\r
 \r
 # 安裝與設定指南\r
 \r
 ## 系統需求\r
 \r
 - **Windows：** Windows 10 或 11，64 位元。從[發佈頁面](https://github.com/cezarlugullo/prosa/releases/latest)取得 \`Prosa-setup.exe\`。\r
-- **macOS 和 Linux：** 即將推出。目前 Prosa 只支援 Windows。\r
+- **macOS：** macOS 14.6 或更新版本。下載適合你晶片（Apple Silicon 或 Intel）的 \`.dmg\`：[發佈頁面](https://github.com/cezarlugullo/prosa/releases/latest)。如果首次開啟時被 macOS 阻擋，請開啟**系統設定 → 私隱與保安**，然後按一下**強制打開**。\r
+- **Linux：** 即將推出。\r
 - **電腦：** 近幾年的電腦都可以。如果有 NVIDIA 或 AMD 顯示卡，轉錄會快得多。\r
 \r
 安裝程式目前還沒有 Microsoft 憑證，因此開啟時 Windows 會顯示**「Windows 已保護您的電腦」**。請按一下**其他資訊**，然後按一下**仍要執行**。\r

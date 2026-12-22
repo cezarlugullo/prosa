@@ -1,11 +1,12 @@
-const a=`<!-- source: 394465a3064b -->\r
+const a=`<!-- source: 344b8edd7166 -->\r
 \r
 # Przewodnik instalacji i konfiguracji\r
 \r
 ## Czego potrzebujesz\r
 \r
 - **Windows:** Windows 10 lub 11, 64-bitowy. Pobierz \`Prosa-setup.exe\` ze [strony wydań](https://github.com/cezarlugullo/prosa/releases/latest).\r
-- **macOS i Linux:** wkrótce. Na razie Prosa działa tylko w systemie Windows.\r
+- **macOS:** macOS 14.6 lub nowszy. Pobierz plik \`.dmg\` dla swojego układu (Apple Silicon lub Intel) ze [strony wydań](https://github.com/cezarlugullo/prosa/releases/latest). Jeśli macOS zablokuje pierwsze otwarcie, przejdź do **Ustawienia systemowe → Prywatność i ochrona** i kliknij **Otwórz mimo to**.\r
+- **Linux:** wkrótce.\r
 - **Komputer:** wystarczy dowolny nowszy komputer. Z kartą graficzną NVIDIA lub AMD transkrypcja jest znacznie szybsza.\r
 \r
 Instalator nie ma jeszcze certyfikatu Microsoft, dlatego przy jego otwarciu system Windows pokazuje komunikat **„System Windows ochronił ten komputer”**. Kliknij **Więcej informacji**, a następnie **Uruchom mimo to**.\r
