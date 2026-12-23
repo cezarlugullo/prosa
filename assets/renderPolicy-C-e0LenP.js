@@ -1,0 +1,1 @@
+import{d as a}from"./marked.esm-C0Rlrcoy.js";function i(e){const d=e.replace(/^## Política de Privacidade do Prosa\r?\n+/,"");return a.parse(d,{walkTokens(r){r.type==="heading"&&r.depth>2&&r.depth--}})}export{i as r};
